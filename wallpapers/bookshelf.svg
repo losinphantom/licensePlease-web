@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <pattern id="shelf-dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.8" fill="#DC6E3E" opacity="0.22"/>
+    </pattern>
+    <pattern id="shelf-grain" width="24" height="8" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="4" x2="24" y2="4" stroke="#221A15" stroke-width="0.9" opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <!-- 暖纸房间底墙 -->
+  <rect width="1600" height="900" fill="#F3E2C6"/>
+  <rect width="1600" height="900" fill="url(#shelf-grain)"/>
+
+  <!-- 左侧窗户洒下的暖纸日光束 -->
+  <polygon points="0,0 560,0 1120,900 220,900" fill="#F9EEDB" opacity="0.72"/>
+  <polygon points="0,0 380,0 820,900 180,900" fill="url(#shelf-dots)"/>
+
+  <!-- 主木框书架背板 -->
+  <rect x="190" y="76" width="1220" height="726" rx="6" fill="#E6CFAF" stroke="#221A15" stroke-width="4"/>
+  <!-- 书架内阴影格 -->
+  <g fill="#D7B88F" stroke="#221A15" stroke-width="2.5">
+    <rect x="220" y="106" width="564" height="186"/>
+    <rect x="816" y="106" width="564" height="186"/>
+    <rect x="220" y="320" width="564" height="196"/>
+    <rect x="816" y="320" width="564" height="196"/>
+    <rect x="220" y="544" width="564" height="226"/>
+    <rect x="816" y="544" width="564" height="226"/>
+  </g>
+
+  <!-- 第一排左格精装书 -->
+  <g stroke="#221A15" stroke-width="2.4">
+    <rect x="242" y="146" width="38" height="146" fill="#F9EEDB"/>
+    <rect x="282" y="128" width="46" height="164" fill="#DC6E3E"/>
+    <rect x="330" y="156" width="34" height="136" fill="#221A15"/>
+    <rect x="366" y="138" width="42" height="154" fill="#F9EEDB"/>
+    <rect x="410" y="160" width="36" height="132" fill="#E39D68"/>
+    <rect x="448" y="132" width="50" height="160" fill="#F9EEDB"/>
+    <!-- 橙色书签丝带 -->
+    <path d="M474 292 v30 l8-8 l8 8 v-30 Z" fill="#DC6E3E"/>
+    <!-- 斜倚的两本书 -->
+    <g transform="rotate(-14 548 292)">
+      <rect x="520" y="150" width="36" height="144" fill="#DC6E3E"/>
+      <rect x="558" y="162" width="34" height="132" fill="#221A15"/>
+    </g>
+    <!-- 陶瓷小罐 -->
+    <ellipse cx="694" cy="252" rx="34" ry="38" fill="#F9EEDB"/>
+    <rect x="676" y="206" width="36" height="14" rx="4" fill="#DC6E3E"/>
+  </g>
+
+  <!-- 第一排右格书脊与盆栽 -->
+  <g stroke="#221A15" stroke-width="2.4">
+    <!-- 窗台垂叶盆栽 -->
+    <polygon points="866,246 930,246 920,292 876,292" fill="#DC6E3E"/>
+    <path d="M898 246 C878 214 854 200 842 184 C870 184 892 204 898 228 Z" fill="#221A15"/>
+    <path d="M898 246 C916 208 946 196 962 182 C944 210 924 226 898 246 Z" fill="#221A15"/>
+    <path d="M898 246 C894 202 898 176 912 154 C918 184 912 214 898 246 Z" fill="#A3461E"/>
+    <rect x="1020" y="136" width="44" height="156" fill="#F9EEDB"/>
+    <rect x="1066" y="152" width="36" height="140" fill="#221A15"/>
+    <rect x="1104" y="128" width="52" height="164" fill="#DC6E3E"/>
+    <rect x="1158" y="146" width="40" height="146" fill="#F9EEDB"/>
+    <rect x="1200" y="158" width="34" height="134" fill="#E39D68"/>
+    <rect x="1236" y="134" width="48" height="158" fill="#F9EEDB"/>
+    <rect x="1286" y="148" width="42" height="144" fill="#221A15"/>
+  </g>
+
+  <!-- 第二排左格：厚词典与横摞档案盒 -->
+  <g stroke="#221A15" stroke-width="2.4">
+    <rect x="246" y="346" width="56" height="170" fill="#221A15"/>
+    <line x1="258" y1="376" x2="290" y2="376" stroke="#DC6E3E" stroke-width="4"/>
+    <line x1="258" y1="484" x2="290" y2="484" stroke="#F9EEDB" stroke-width="3"/>
+    <rect x="304" y="362" width="42" height="154" fill="#F9EEDB"/>
+    <rect x="348" y="352" width="46" height="164" fill="#DC6E3E"/>
+    <rect x="396" y="370" width="36" height="146" fill="#F9EEDB"/>
+    <!-- 横摞精装书 -->
+    <rect x="478" y="484" width="214" height="32" rx="3" fill="#F9EEDB"/>
+    <rect x="492" y="452" width="188" height="32" rx="3" fill="#DC6E3E"/>
+    <rect x="506" y="422" width="162" height="30" rx="3" fill="#221A15"/>
+    <!-- 窝在书顶打盹的小猫剪影 -->
+    <path d="M542 422 c0-26 20-42 46-42 c18 0 32 8 38 20 c8-10 18-12 24-2 c4 7 0 24-12 24 Z" fill="#221A15"/>
+    <polygon points="552,388 558,368 570,382" fill="#221A15"/>
+    <polygon points="574,382 586,368 590,388" fill="#221A15"/>
+    <path d="M634 414 c18 0 28-14 22-24" fill="none" stroke="#221A15" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 第二排右格：错落书脊与复古台灯 -->
+  <g stroke="#221A15" stroke-width="2.4">
+    <rect x="844" y="366" width="38" height="150" fill="#F9EEDB"/>
+    <rect x="884" y="348" width="44" height="168" fill="#E39D68"/>
+    <rect x="930" y="376" width="34" height="140" fill="#221A15"/>
+    <rect x="966" y="356" width="48" height="160" fill="#F9EEDB"/>
+    <rect x="1016" y="368" width="36" height="148" fill="#DC6E3E"/>
+    <!-- 纸面装饰框画 -->
+    <rect x="1120" y="372" width="118" height="144" fill="#F9EEDB"/>
+    <rect x="1134" y="386" width="90" height="116" fill="#F3E2C6"/>
+    <circle cx="1179" cy="432" r="24" fill="#DC6E3E"/>
+    <path d="M1142 488 L1172 452 L1194 474 L1216 446 V498 H1142 Z" fill="#221A15"/>
+  </g>
+
+  <!-- 第三排：大型牛皮纸档案盒与大开本画册 -->
+  <g stroke="#221A15" stroke-width="2.4">
+    <rect x="244" y="592" width="78" height="178" fill="#F9EEDB"/>
+    <rect x="260" y="622" width="46" height="24" fill="#DC6E3E"/>
+    <circle cx="283" cy="726" r="10" fill="#221A15"/>
+    <rect x="330" y="592" width="78" height="178" fill="#F9EEDB"/>
+    <rect x="346" y="622" width="46" height="24" fill="#221A15"/>
+    <circle cx="369" cy="726" r="10" fill="#DC6E3E"/>
+    <rect x="424" y="616" width="42" height="154" fill="#DC6E3E"/>
+    <rect x="468" y="602" width="52" height="168" fill="#221A15"/>
+    <rect x="522" y="622" width="38" height="148" fill="#F9EEDB"/>
+    <rect x="562" y="610" width="46" height="160" fill="#E39D68"/>
+    <rect x="610" y="626" width="40" height="144" fill="#F9EEDB"/>
+
+    <!-- 右下格大画册与热茶杯 -->
+    <rect x="852" y="608" width="54" height="162" fill="#221A15"/>
+    <rect x="908" y="596" width="48" height="174" fill="#F9EEDB"/>
+    <rect x="958" y="618" width="44" height="152" fill="#DC6E3E"/>
+    <rect x="1004" y="606" width="52" height="164" fill="#F9EEDB"/>
+    <!-- 陶土茶杯与袅袅热气 -->
+    <path d="M1180 714 h72 v32 a24 24 0 0 1-24 24 h-24 a24 24 0 0 1-24-24 Z" fill="#DC6E3E"/>
+    <path d="M1252 722 h14 a12 12 0 0 1 0 24 h-14" fill="none" stroke="#221A15" stroke-width="4"/>
+    <path d="M1200 700 q-8-14 2-26 q10-12 0-24 M1224 700 q-8-14 2-26 q10-12 0-24" fill="none" stroke="#221A15" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- 书架横木厚板与底部书桌缘 -->
+  <g fill="#221A15">
+    <rect x="180" y="70" width="1240" height="14" rx="3"/>
+    <rect x="190" y="292" width="1220" height="16"/>
+    <rect x="190" y="516" width="1220" height="16"/>
+    <rect x="160" y="770" width="1280" height="22" rx="3"/>
+  </g>
+  <rect y="810" width="1600" height="90" fill="#E3C7A1" stroke="#221A15" stroke-width="3"/>
+</svg>

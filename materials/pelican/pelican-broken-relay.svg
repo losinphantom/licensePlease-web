@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="pbr-title pbr-desc">
+  <title id="pbr-title">Pelican Riding a Bicycle — Broken Relay</title>
+  <desc id="pbr-desc">A solemn pelican sits on a bicycle whose third wheel is wedged high inside its frame. Two orange webbed feet sprout from the handlebars. The empty pedals turn above a dropped chain.</desc>
+  <style>
+    .pbr-line{stroke:#221A15;stroke-linecap:round;stroke-linejoin:round}
+    .pbr-print{font-family:"Courier New",Courier,monospace;font-weight:700;letter-spacing:2px}
+  </style>
+  <defs>
+    <pattern id="pbr-dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".78" fill="#221A15"/>
+      <circle cx="3" cy="3" r=".55" fill="#221A15"/>
+    </pattern>
+    <pattern id="pbr-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <path d="M0 0V5" fill="none" stroke="#221A15" stroke-width="1.2"/>
+    </pattern>
+    <filter id="pbr-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="17"/>
+      <feColorMatrix values="0 0 0 0 .13  0 0 0 0 .10  0 0 0 0 .08  0 0 0 .10 0"/>
+    </filter>
+    <g id="pbr-spoke" stroke="#221A15" stroke-width=".95" fill="none">
+      <path d="M-4 -4L0 -48 M4 4L0 48 M3 -4L12.4 -46.4 M-3 4L-12.4 46.4"/>
+    </g>
+    <g id="pbr-wheel">
+      <circle r="53.5" fill="#F4EFE6" fill-opacity=".82"/>
+      <g opacity=".83">
+        <use href="#pbr-spoke"/><use href="#pbr-spoke" transform="rotate(30)"/>
+        <use href="#pbr-spoke" transform="rotate(60)"/><use href="#pbr-spoke" transform="rotate(90)"/>
+        <use href="#pbr-spoke" transform="rotate(120)"/><use href="#pbr-spoke" transform="rotate(150)"/>
+      </g>
+      <circle r="48.5" stroke="#221A15" stroke-width="5" fill="none"/>
+      <circle r="48.5" stroke="#4A748E" stroke-width="2.8" fill="none"/>
+      <circle r="54.5" stroke="#221A15" stroke-width="6.4" fill="none"/>
+      <circle r="54.5" stroke="#F4EFE6" stroke-width="1.4" stroke-dasharray="2 8" fill="none"/>
+      <path d="M27 -47.2A54.5 54.5 0 0 0 10 -53.5" fill="none" stroke="#FFFDF7" stroke-width="1.8"/>
+      <circle r="6.1" fill="#FFFDF7" stroke="#221A15" stroke-width="2"/>
+      <circle r="2" fill="#221A15"/>
+    </g>
+    <!-- Cast frame and one four-toed pelican foot, keyed at the ankle. -->
+    <path id="pbr-frame" d="M190 305L274 216L309 308ZM274 216L429 213L309 308 M429 213L438 246Q451 277 475 305"/>
+    <g id="pbr-foot" class="pbr-line">
+      <path d="M-4 5L-5 -5Q-5 -10 -8 -12Q-11 -15 -9 -16Q-6 -17 -2 -14Q2 -16 3 -21L8 -36Q9 -39 11 -37L13 -32Q14 -24 18 -24Q24 -25 32 -35Q35 -38 36 -35L36 -31Q33 -24 31 -21Q37 -18 48 -22Q52 -23 53 -20Q48 -14 43 -10Q46 -7 50 -6Q53 -5 52 -3Q48 0 42 -1L18 -4Q9 -5 5 -2L5 5Z" fill="#D96B38" stroke-width="2.3"/>
+      <path d="M3 -13Q8 -20 10 -32 M5 -12Q18 -18 32 -31 M7 -11Q23 -12 47 -19 M9 -9Q25 -5 46 -4" fill="none" stroke-width="1.15"/>
+      <path d="M-2 -7L2 -8 M-2 -4L3 -5 M-1 -1L3 -2" fill="none" stroke="#FFFDF7" stroke-width="1.2"/>
+      <path d="M15 -11Q28 -15 44 -17Q37 -13 31 -11L26 -9Z" fill="url(#pbr-dots)" stroke="none" opacity=".48"/>
+      <path d="M-6 4L6 4L6 9L-6 9Z" fill="#4A748E" stroke-width="1.5"/>
+      <path d="M-3 6H3" fill="none" stroke="#FFFDF7" stroke-width="1"/>
+    </g>
+  </defs>
+
+  <!-- Warm-paper coastal plate; the press slips only at the right edge of the sun and horizon. -->
+  <rect width="640" height="420" fill="#F4EFE6"/>
+  <g fill="none" class="pbr-line" stroke-width="1.4" opacity=".48">
+    <path d="M36 124Q70 118 91 122T138 119 M49 139Q72 136 91 139 M534 171Q554 167 578 171T612 170"/>
+  </g>
+  <g transform="translate(553 73)">
+    <path d="M31 -13A33 33 0 1 0 28 17H36V10H29V3H39V-5H27V-12Z" fill="#D96B38"/>
+    <path d="M-31 11A33 33 0 0 0 28 17H36V10H16Q-4 19 -31 11Z" fill="url(#pbr-dots)" opacity=".38"/>
+    <path d="M29 -15A33 33 0 1 0 28 17H36 M31 -6H39 M32 3H41" fill="none" class="pbr-line" stroke-width="1.8"/>
+    <path d="M35 -15h7v3h-7z m7 11h4v3h-4z m-3 23h5v3h-5z" fill="#4A748E"/>
+  </g>
+  <path d="M0 265H514V261H532V266H561V262H575V266H640V363H0Z" fill="#4A748E" opacity=".24"/>
+  <path d="M0 265H514V261H532V266H561V262H575V266H640" class="pbr-line" fill="none" stroke-width="1.7"/>
+  <g class="pbr-line" fill="none" stroke-width="1.4" opacity=".55">
+    <path d="M30 293q12 -6 24 0t24 0 M63 319q10 -5 20 0t20 0 M529 302q12 -6 24 0t24 0 M555 336q8 -4 16 0t16 0"/>
+  </g>
+  <g fill="#4A748E" opacity=".44">
+    <path d="M58 226h18v3H58z m19 -4h7v4h-7z m8 -4h4v4h-4z M540 241h18v3h-18z m20 -5h6v4h-6z M574 236h3v3h-3z"/>
+  </g>
+  <path d="M0 363H640V420H0Z" fill="#221A15" opacity=".07"/>
+  <path d="M0 363H640" class="pbr-line" stroke-width="2.7"/>
+  <path d="M29 386h54m71 11h49m46 -14h53m46 13h17m168 -15h38" fill="none" class="pbr-line" stroke-width="1.4" opacity=".35"/>
+  <ellipse cx="331" cy="364" rx="201" ry="5.3" fill="#221A15" opacity=".16"/>
+
+  <!-- Rolling stock: two street wheels and an impossible, suspended frame wheel. -->
+  <use href="#pbr-wheel" transform="translate(190 305)"/>
+  <use href="#pbr-wheel" transform="translate(475 305)"/>
+  <g fill="none" class="pbr-line" stroke-width="2.4">
+    <path d="M136 277A61 61 0 0 1 220 252 M429 264A61 61 0 0 1 531 279"/>
+  </g>
+  <use href="#pbr-frame" fill="none" class="pbr-line" stroke-width="8"/>
+  <use href="#pbr-frame" fill="none" stroke="#D96B38" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M432 221l6 20" stroke="#4A748E" class="pbr-line" fill="none" stroke-width="6"/>
+  <path d="M431 221l5 18 M319 299l24 -17" stroke="#FFFDF7" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <g transform="translate(350 248) rotate(-12) scale(.73)">
+    <use href="#pbr-wheel"/>
+    <path d="M-29 -49A57 57 0 0 1 31 -48" fill="none" stroke="#D96B38" stroke-width="3"/>
+  </g>
+  <g class="pbr-line">
+    <path d="M350 248L363 228L363 215H371L370 231L355 251Z" fill="#4A748E" stroke-width="2.2"/>
+    <path d="M356 241l9 -13" fill="none" stroke="#FFFDF7" stroke-width="1.2"/>
+    <circle cx="350" cy="248" r="3.3" fill="#FFFDF7" stroke-width="1.6"/>
+    <path d="M364 212h8v6h-8z" fill="#D96B38" stroke-width="1.5"/>
+    <path d="M270 217l-4 -23" fill="none" stroke-width="5.5"/>
+    <path d="M246 192Q259 185 284 188Q293 190 294 193Q283 200 251 198Z" fill="#4A748E" stroke-width="2.3"/>
+  </g>
+
+  <!-- The return run of the chain has come completely off the crank; both pedal treads are bare. -->
+  <path d="M189 299Q212 304 227 323Q243 348 281 345Q307 344 317 337" fill="none" class="pbr-line" stroke-width="3.3"/>
+  <path d="M189 299Q212 304 227 323Q243 348 281 345Q307 344 317 337" stroke="#F4EFE6" fill="none" stroke-width="1" stroke-linecap="round" stroke-dasharray="1.8 3.8"/>
+  <g class="pbr-line">
+    <path d="M309 308l-25 -18" fill="none" stroke-width="4.8"/>
+    <rect x="269" y="285" width="26" height="6" rx="1.5" fill="#4A748E" stroke-width="1.8"/>
+    <circle cx="309" cy="308" r="16.5" fill="#F4EFE6" stroke-width="3" stroke-dasharray="2 2"/>
+    <circle cx="309" cy="308" r="11" fill="none" stroke-width="1.5"/>
+    <path d="M309 308l26 19" fill="none" stroke-width="5.3"/>
+    <circle cx="309" cy="308" r="4" fill="#FFFDF7" stroke-width="1.8"/>
+    <path d="M321 326h28v7h-28z" fill="#4A748E" stroke-width="1.8"/>
+    <path d="M324 328h22 M272 287h20" stroke="#FFFDF7" fill="none" stroke-width="1.2"/>
+  </g>
+
+  <!-- Upright, unruffled bird. The fault has removed its legs, not its dignity. -->
+  <g class="pbr-line">
+    <path d="M256 160Q230 151 204 150L215 158L197 160Q208 168 221 169L209 175Q231 182 257 177Z" fill="#FFFDF7" stroke-width="2.3"/>
+    <path d="M210 155l29 9m-27 0l23 5m-12 5l12 -1" fill="none" stroke-width="1.1"/>
+    <path d="M241 175Q232 145 258 124Q274 112 303 108C314 105 314 89 318 76Q327 44 354 41C368 40 378 46 379 57Q378 70 367 80Q345 96 351 111C356 123 368 132 366 148Q364 177 335 190Q313 201 279 196Q251 192 241 175Z" fill="#FFFDF7" stroke-width="2.9"/>
+    <path d="M365 152Q351 188 292 193Q315 199 340 187Q358 177 365 152Z" fill="url(#pbr-hatch)" stroke="none" opacity=".58"/>
+    <path d="M351 42Q342 30 328 36Q339 38 342 45Q330 40 320 46Q331 46 337 51Q327 50 323 54" fill="#FFFDF7" stroke-width="1.7"/>
+    <path d="M324 87Q326 71 336 61 M328 90Q331 78 335 74 M348 117q7 11 8 20 M345 121q2 5 3 10" fill="none" stroke-width="1.25" opacity=".66"/>
+    <path d="M236 167C246 143 267 129 298 127Q326 126 340 141Q344 157 328 170Q307 188 278 189L251 194L257 187L234 190L244 182L222 185Q232 176 238 173L226 177Z" fill="#4A748E" stroke-width="2.7"/>
+    <path d="M240 176Q264 159 290 155Q312 152 327 144Q313 160 291 170Q266 181 239 186L250 179Z" fill="url(#pbr-hatch)" stroke="none" opacity=".75"/>
+    <g fill="none" stroke-width="1.35">
+      <path d="M248 164Q265 145 289 139 M252 168Q277 146 308 143 M244 178Q272 166 299 151 M250 184Q280 173 309 155 M261 186Q296 174 319 155 M283 183Q309 173 325 157"/>
+      <path d="M307 133q4 3 1 7q6 -1 8 -4q4 4 1 8q6 -1 8 -4q4 3 2 7" opacity=".84"/>
+      <path d="M253 156Q266 143 285 138 M265 151q12 -8 23 -11" stroke="#FFFDF7" opacity=".75"/>
+    </g>
+    <path d="M353 52Q364 46 374 54L373 61Q363 65 355 59Z" fill="#F4EFE6" stroke-width="1.25"/>
+    <circle cx="365" cy="55" r="4.1" fill="#FFFDF7" stroke-width="1.4"/>
+    <circle cx="366.5" cy="55.8" r="1.8" fill="#221A15" stroke="none"/>
+    <path d="M354 49Q363 49 371 50" fill="none" stroke-width="2.3"/>
+    <!-- Long flat bill and distended pouch: the folds engrave a dry, poker-faced expression. -->
+    <path d="M373 68Q423 73 491 72Q475 91 451 104Q425 119 399 112Q382 107 374 87Z" fill="#D96B38" stroke-width="2.6"/>
+    <path d="M381 91Q410 116 444 101Q467 91 486 77Q464 105 439 113Q397 126 381 91Z" fill="url(#pbr-dots)" stroke="none" opacity=".35"/>
+    <path d="M383 86Q414 112 463 92 M391 94Q415 110 448 99 M403 101Q417 108 433 104" fill="none" stroke-width="1.15"/>
+    <path d="M372 54C417 50 466 59 500 66Q507 68 503 76Q499 83 495 78L492 73Q426 73 374 75Z" fill="#F4EFE6" stroke-width="2.6"/>
+    <path d="M375 62Q428 58 494 69Q433 65 376 70Z" fill="#D96B38" stroke="none" opacity=".72"/>
+    <path d="M377 69Q430 65 492 70 M493 71q5 0 6 5" fill="none" stroke-width="1.2"/>
+    <path d="M382 60l6 -1" fill="none" stroke-width="1.7"/>
+  </g>
+
+  <!-- Two independent feet terminate the two branches of the metal steering yoke. -->
+  <g class="pbr-line" fill="none" stroke-linejoin="round">
+    <path d="M429 213l3 -21Q433 184 429 184L421 184Q413 184 413 173 M432 195Q438 202 452 202L464 202Q472 202 472 192" stroke-width="7"/>
+    <path d="M429 213l3 -21Q433 184 429 184L421 184Q413 184 413 173 M432 195Q438 202 452 202L464 202Q472 202 472 192" stroke="#4A748E" stroke-width="3.6"/>
+    <path d="M433 194Q448 206 455 221Q461 231 453 243" stroke-width="1.3"/>
+  </g>
+  <use href="#pbr-foot" transform="translate(413 167) rotate(-9) scale(-.85 .85)"/>
+  <use href="#pbr-foot" transform="translate(472 185) rotate(7)"/>
+  <g class="pbr-line" fill="none" stroke-width="1.2" opacity=".9">
+    <path d="M418 182l-1 4m4 -3l-1 4m4 -4v4 M455 200v4m3 -4v4m3 -4v4"/>
+  </g>
+
+  <g transform="translate(26 30)">
+    <rect width="132" height="34" rx="3" fill="none" stroke="#4A748E" stroke-width="2.4"/>
+    <text x="66" y="22" text-anchor="middle" fill="#4A748E" class="pbr-print" font-size="13">RELAY · ERR</text>
+  </g>
+  <text x="611" y="401" text-anchor="end" fill="#221A15" font-family="'Courier New',Courier,monospace" font-size="9.5" letter-spacing=".6">fast-pelican-relay.net · LOW-BIT</text>
+  <rect width="640" height="420" filter="url(#pbr-grain)" pointer-events="none"/>
+</svg>

@@ -1,0 +1,54 @@
+{
+  "vesselsCanvas": {
+    "width": 360,
+    "height": 260
+  },
+  "corkCanvas": {
+    "width": 72,
+    "height": 48
+  },
+  "clockCanvas": {
+    "width": 360,
+    "height": 440
+  },
+  "vessels": [
+    {
+      "cap": 8,
+      "x": 75,
+      "y": 20,
+      "w": 26,
+      "h": 176,
+      "mouthY": 10
+    },
+    {
+      "cap": 5,
+      "x": 168,
+      "y": 86,
+      "w": 25,
+      "h": 110,
+      "mouthY": 77
+    },
+    {
+      "cap": 3,
+      "x": 261,
+      "y": 130,
+      "w": 25,
+      "h": 66,
+      "mouthY": 123
+    }
+  ],
+  "pipeY": 231,
+  "clock": {
+    "dialCx": 180,
+    "dialCy": 166,
+    "dialR": 99,
+    "pendPivotX": 180,
+    "pendPivotY": 304,
+    "pendWin": {
+      "x": 93,
+      "y": 304,
+      "w": 174,
+      "h": 77
+    }
+  }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#E6E8EC" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="A/OS" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="icon" href="./pda-icon.svg" type="image/svg+xml" />
+    <title>A/OS · 设计原型</title>
+    <script type="module" crossorigin src="./assets/index-DJMHig3_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-a7yk-WYo.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if ("serviceWorker" in navigator) {
+        const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+        if (isLocal) {
+          navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => r.unregister())).catch(() => {});
+        } else if (location.protocol === "https:" || location.protocol === "http:") {
+          window.addEventListener("load", () => {
+            navigator.serviceWorker.register("./sw.js").catch(() => {});
+          });
+        }
+      }
+    </script>
+  </body>
+</html>

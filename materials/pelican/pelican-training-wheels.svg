@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="pt-t pt-d">
+  <title id="pt-t">Pelican Riding a Bicycle — Training Wheels</title>
+  <desc id="pt-d">A careful beginner pelican in a little helmet grips the bars tightly on a bike fitted with two bracketed training wheels, one on each side of the rear wheel, with a learner plate and practice cones.</desc>
+  <style>
+    .ink{stroke:#221A15;stroke-linecap:round;stroke-linejoin:round}
+    .paper{fill:#F4EFE6}
+    .hi{fill:#FFFDF7}
+    .clay{fill:#D96B38}
+    .blue{fill:#4A748E}
+    .none{fill:none}
+    .stamp{font-family:"Courier New",Courier,monospace;font-weight:700;letter-spacing:2px}
+    .plate{font-family:Arial,Helvetica,sans-serif;font-weight:900}
+  </style>
+  <defs>
+    <filter id="pt-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="5"/>
+      <feColorMatrix values="0 0 0 0 0.13  0 0 0 0 0.10  0 0 0 0 0.08  0 0 0 0.10 0"/>
+    </filter>
+    <pattern id="pt-dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#D96B38" opacity="0.55"/>
+    </pattern>
+    <pattern id="pt-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#221A15" stroke-width="1" opacity="0.35"/>
+    </pattern>
+    <g id="pt-spokes" stroke="#221A15" stroke-width="1.1">
+      <line x1="0" y1="-54" x2="0" y2="54"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(15)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(30)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(45)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(60)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(75)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(90)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(105)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(120)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(135)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(150)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(165)"/>
+    </g>
+    <g id="pt-wheel">
+      <circle r="62" fill="#FFFDF7" fill-opacity="0.35"/>
+      <use href="#pt-spokes"/>
+      <circle r="55" fill="none" stroke="#4A748E" stroke-width="4"/>
+      <circle r="55" fill="none" stroke="#221A15" stroke-width="1.6"/>
+      <circle r="62" fill="none" stroke="#221A15" stroke-width="8"/>
+      <circle r="62" fill="none" stroke="#F4EFE6" stroke-width="1.4" stroke-dasharray="2 9" opacity="0.8"/>
+      <circle r="9" fill="#FFFDF7" stroke="#221A15" stroke-width="2.5"/>
+      <circle r="3" fill="#221A15"/>
+    </g>
+    <!-- small training wheel, 6 chunky spokes -->
+    <g id="pt-twheel">
+      <circle r="17" fill="#FFFDF7"/>
+      <g stroke="#221A15" stroke-width="1.6">
+        <line x1="0" y1="-12" x2="0" y2="12"/>
+        <line x1="0" y1="-12" x2="0" y2="12" transform="rotate(60)"/>
+        <line x1="0" y1="-12" x2="0" y2="12" transform="rotate(120)"/>
+      </g>
+      <circle r="12" fill="none" stroke="#D96B38" stroke-width="3"/>
+      <circle r="12" fill="none" stroke="#221A15" stroke-width="1.2"/>
+      <circle r="17" fill="none" stroke="#221A15" stroke-width="5.5"/>
+      <circle r="4" fill="#FFFDF7" stroke="#221A15" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <rect class="paper" width="640" height="420"/>
+
+  <!-- practice yard backdrop -->
+  <circle cx="580" cy="54" r="36" class="clay" opacity="0.85"/>
+  <circle cx="580" cy="54" r="36" fill="url(#pt-dots)"/>
+  <circle cx="580" cy="54" r="36" class="none ink" stroke-width="2"/>
+  <path d="M0 250 C120 236 220 258 340 246 C460 234 540 252 640 240 V362 H0 Z" class="blue" opacity="0.22"/>
+  <path d="M0 250 C120 236 220 258 340 246 C460 234 540 252 640 240" class="ink none" stroke-width="2"/>
+  <!-- little fence -->
+  <g class="ink" stroke-width="2" fill="#FFFDF7">
+    <path d="M30 262 v-30 l6 -8 6 8 v30 Z"/><path d="M60 260 v-30 l6 -8 6 8 v30 Z"/><path d="M90 258 v-30 l6 -8 6 8 v30 Z"/>
+    <path d="M24 240 H112 M24 252 H112" fill="none"/>
+  </g>
+  <path d="M220 80 C240 72 260 84 280 76 M200 104 C226 96 250 110 276 100" class="ink none" stroke-width="2" opacity="0.5"/>
+
+  <!-- ground with chalk practice line -->
+  <path d="M0 362 H640 V420 H0 Z" fill="#E7DCCB"/>
+  <path d="M0 362 H640" class="ink none" stroke-width="3"/>
+  <path d="M20 390 H620" stroke="#FFFDF7" stroke-width="4" stroke-dasharray="18 12" stroke-linecap="round"/>
+  <ellipse cx="330" cy="365" rx="180" ry="6" fill="#221A15" opacity="0.15"/>
+
+  <!-- cones -->
+  <g class="ink" stroke-width="2.2">
+    <path d="M560 362 L572 318 L584 362 Z" class="clay"/>
+    <path d="M566 340 L578 340" stroke="#FFFDF7" stroke-width="4"/>
+    <rect x="552" y="360" width="40" height="5" rx="1" class="clay"/>
+    <path d="M70 362 L80 326 L90 362 Z" class="clay"/>
+    <path d="M75 344 L85 344" stroke="#FFFDF7" stroke-width="3.4"/>
+    <rect x="63" y="360" width="34" height="5" rx="1" class="clay"/>
+  </g>
+
+  <!-- FAR TRAINING WHEEL (behind rear wheel, slightly up = farther side) -->
+  <!-- FAR LEG -->
+  <g>
+    <path d="M306 198 L334 240 L301 290" class="ink none" stroke-width="9"/>
+    <path d="M306 198 L334 240 L301 290" fill="none" stroke="#B9582D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M288 294 L312 286 L310 298 Z" fill="#B9582D" class="ink" stroke-width="2.2"/>
+  </g>
+
+  <!-- MAIN WHEELS -->
+  <use href="#pt-wheel" x="210" y="300"/>
+  <use href="#pt-wheel" x="450" y="300"/>
+
+  <!-- DRIVETRAIN with chain guard -->
+  <path d="M210 291 L318 294 M210 309 L318 330" fill="none" stroke="#221A15" stroke-width="3.2" stroke-dasharray="3 2"/>
+  <circle cx="210" cy="300" r="11" fill="none" stroke="#221A15" stroke-width="2.5" stroke-dasharray="2.4 1.6"/>
+  <circle cx="318" cy="312" r="21" fill="none" stroke="#221A15" stroke-width="3" stroke-dasharray="2.5 2.5"/>
+  <path d="M236 290 L318 288 A24 24 0 0 1 330 330 L250 314 Z" class="blue ink" stroke-width="2.2" opacity="0.92"/>
+  <path d="M252 296 L314 296" stroke="#FFFDF7" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+  <path d="M318 312 L299 292" class="ink none" stroke-width="5"/>
+
+  <!-- FAR TRAINING WHEEL (far side, set back & slightly higher in perspective) -->
+  <ellipse cx="282" cy="357" rx="17" ry="2.8" fill="#221A15" opacity="0.2"/>
+  <path d="M210 300 L240 324 L282 342" class="ink none" stroke-width="6"/>
+  <path d="M210 300 L240 324 L282 342" fill="none" stroke="#4A748E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="240" cy="324" r="2.3" class="hi ink" stroke-width="1.4"/>
+  <g transform="translate(282 342) scale(0.9)">
+    <use href="#pt-twheel"/>
+  </g>
+
+  <!-- FRAME (step-through, beginner friendly) -->
+  <g class="ink" fill="none" stroke-width="7">
+    <path d="M210 300 L318 312"/>
+    <path d="M210 300 L298 218"/>
+    <path d="M318 312 L294 204"/>
+    <path d="M300 236 C350 250 400 240 430 228"/>
+    <path d="M318 312 L434 246"/>
+    <path d="M434 246 Q446 270 450 300"/>
+    <path d="M423 206 L435 248" stroke-width="10"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="3.6" stroke="#D96B38">
+    <path d="M210 300 L318 312"/>
+    <path d="M210 300 L298 218"/>
+    <path d="M318 312 L294 204"/>
+    <path d="M300 236 C350 250 400 240 430 228"/>
+    <path d="M318 312 L434 246"/>
+    <path d="M434 246 Q446 270 450 300"/>
+  </g>
+  <path d="M423 206 L435 248" stroke="#4A748E" stroke-width="5" stroke-linecap="round"/>
+  <!-- front basket -->
+  <path d="M444 196 L490 196 L484 228 L450 228 Z" class="hi ink" stroke-width="2.4"/>
+  <path d="M452 196 L456 228 M464 196 L465 228 M476 196 L474 228 M446 208 L488 208 M448 218 L486 218" class="ink none" stroke-width="1.2"/>
+  <path d="M440 228 L450 228" class="ink none" stroke-width="3"/>
+  <!-- fish snack in basket -->
+  <path d="M456 196 C462 186 476 186 482 194 L490 188 L488 198 Z" class="blue ink" stroke-width="1.8"/>
+  <!-- tall upright bars -->
+  <path d="M423 206 L428 186 L410 180 Q398 178 400 190" class="ink none" stroke-width="5"/>
+  <path d="M406 180 Q397 180 399 190" fill="none" stroke="#D96B38" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- streamers -->
+  <path d="M398 190 C390 196 384 192 378 198 M400 192 C396 202 388 200 384 208" stroke="#4A748E" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- saddle -->
+  <path d="M294 204 L292 198" class="ink none" stroke-width="5"/>
+  <path d="M266 196 C274 189 306 187 318 194 C312 201 284 203 266 196 Z" class="blue ink" stroke-width="2.4"/>
+
+  <!-- L plate on seat post -->
+  <g transform="rotate(-6 262 226)">
+    <rect x="244" y="210" width="34" height="32" rx="3" class="hi ink" stroke-width="2.4"/>
+    <text x="261" y="236" text-anchor="middle" class="plate" font-size="24" fill="#D96B38">L</text>
+  </g>
+  <path d="M278 222 L294 220" class="ink none" stroke-width="2"/>
+
+  <!-- PELICAN, sitting tall and careful -->
+  <g transform="rotate(-4 310 200)">
+    <path d="M270 176 L236 170 L246 180 L234 188 L270 194 Z" class="hi ink" stroke-width="2.4"/>
+    <!-- body -->
+    <path d="M262 190 C250 150 282 120 330 118 C370 116 394 138 390 166 C386 196 350 210 310 206 C286 204 268 200 262 190 Z" class="hi ink" stroke-width="2.8"/>
+    <path d="M330 202 C356 200 376 188 386 170 L390 166 C386 196 350 210 310 206 Z" fill="url(#pt-hatch)"/>
+    <!-- neck, straighter and stiff -->
+    <path d="M340 132 C336 106 352 80 374 70 C394 62 410 72 406 90 C402 102 392 104 382 110 C372 118 370 130 374 140 C362 146 348 142 340 132 Z" class="hi ink" stroke-width="2.8"/>
+    <!-- helmet -->
+    <path d="M358 76 C360 52 384 44 402 52 C414 58 416 70 412 78 C394 72 374 72 358 76 Z" class="blue ink" stroke-width="2.6"/>
+    <path d="M366 70 C372 56 388 50 400 54" stroke="#D96B38" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M384 52 L386 60 M396 54 L396 62" class="ink none" stroke-width="1.6"/>
+    <path d="M374 64 C384 60 392 60 400 58" stroke="#FFFDF7" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <path d="M362 76 C362 88 372 100 386 104" class="ink none" stroke-width="2"/>
+    <circle cx="386" cy="104" r="2.2" class="hi ink" stroke-width="1.4"/>
+    <!-- wide careful eye + worried brow -->
+    <circle cx="394" cy="82" r="6" class="hi ink" stroke-width="2"/>
+    <circle cx="396" cy="83" r="3" fill="#221A15"/>
+    <circle cx="397" cy="81.5" r="1" fill="#FFFDF7"/>
+    <path d="M386 74 L402 72" class="ink none" stroke-width="2.2" transform="rotate(10 394 73)"/>
+    <!-- sweat drops -->
+    <path d="M414 66 C418 72 420 76 416 78 C412 78 412 74 414 66 Z" class="hi ink" stroke-width="1.6"/>
+    <path d="M422 80 C425 84 426 87 423 88 C420 88 420 85 422 80 Z" class="hi ink" stroke-width="1.4"/>
+    <!-- pouch tucked in, concentrating -->
+    <path d="M402 94 C436 98 474 100 506 98 C498 110 474 122 446 122 C422 122 406 112 402 102 Z" class="clay ink" stroke-width="2.6"/>
+    <path d="M402 94 C436 98 474 100 506 98 C498 110 474 122 446 122 C422 122 406 112 402 102 Z" fill="url(#pt-dots)" opacity="0.6"/>
+    <path d="M430 114 C444 110 460 110 474 108" stroke="#FFFDF7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <!-- upper mandible -->
+    <path d="M400 76 C440 76 482 84 516 92 C522 94 522 102 514 102 C510 100 508 98 504 98 C472 96 438 94 402 94 Z" fill="#E8A35C" class="ink" stroke-width="2.6"/>
+    <path d="M406 86 C444 86 480 92 510 97" class="ink none" stroke-width="1.2"/>
+    <path d="M404 94 C410 98 414 98 418 95" class="ink none" stroke-width="1.8"/>
+    <!-- folded wing pressed in -->
+    <path d="M284 146 C312 130 354 132 370 150 C382 168 364 186 336 190 C310 192 288 184 272 174 Z" class="blue ink" stroke-width="2.6"/>
+    <path d="M292 154 C316 144 344 144 360 156 M286 166 C312 158 342 160 362 172" class="ink none" stroke-width="1.5"/>
+    <path d="M276 176 L250 190 L270 190 L258 200 L284 190 Z" class="blue ink" stroke-width="2.2"/>
+    <!-- stiff arm-wing, elbows locked -->
+    <path d="M352 150 C374 154 394 164 408 178 L402 188 C386 180 368 178 348 176 Z" class="blue ink" stroke-width="2.4"/>
+    <!-- white-knuckle grip -->
+    <path d="M394 178 C400 170 412 172 412 182 C412 190 402 194 394 190" class="hi ink" stroke-width="2.4"/>
+    <path d="M399 178 L408 178 M398 183 L408 184 M399 188 L406 189" class="ink none" stroke-width="1.4"/>
+  </g>
+  <!-- grip tension marks -->
+  <path d="M414 170 L420 164 M418 178 L426 176 M414 188 L420 194" class="ink none" stroke-width="1.8"/>
+
+  <!-- NEAR LEG, knee careful and high -->
+  <path d="M318 198 L350 248 L340 330" class="ink none" stroke-width="9"/>
+  <path d="M318 198 L350 248 L340 330" fill="none" stroke="#D96B38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="350" cy="248" r="3.4" fill="#221A15"/>
+  <!-- knee pad -->
+  <path d="M342 240 C348 234 360 238 360 248 C358 256 348 258 344 254 Z" class="blue ink" stroke-width="2"/>
+  <path d="M318 312 L338 332" class="ink none" stroke-width="6"/>
+  <circle cx="318" cy="312" r="5" class="hi ink" stroke-width="2"/>
+  <rect x="326" y="329" width="26" height="7" rx="2" class="blue ink" stroke-width="2"/>
+  <rect x="287" y="289" width="24" height="6" rx="2" class="blue ink" stroke-width="2" opacity="0.85"/>
+  <path d="M328 330 C334 322 350 320 360 326 L356 332 L348 330 L344 334 L336 331 Z" class="clay ink" stroke-width="2.2"/>
+
+  <!-- NEAR TRAINING WHEEL (in front of rear wheel) -->
+  <ellipse cx="176" cy="363" rx="20" ry="3.2" fill="#221A15" opacity="0.22"/>
+  <path d="M210 300 L194 318 L176 345" class="ink none" stroke-width="7"/>
+  <path d="M210 300 L194 318 L176 345" fill="none" stroke="#4A748E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 309 L206 315" stroke="#FFFDF7" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- axle mount plate + bolts -->
+  <path d="M202 292 L220 292 L220 308 L202 308 Z" class="hi ink" stroke-width="2.2" transform="rotate(-20 211 300)"/>
+  <circle cx="210" cy="300" r="3.6" fill="#221A15"/>
+  <circle cx="194" cy="318" r="2.6" class="hi ink" stroke-width="1.6"/>
+  <use href="#pt-twheel" x="176" y="345"/>
+
+  <!-- wobble marks -->
+  <path d="M132 260 C124 276 124 296 130 312 M120 268 C114 280 114 294 118 306" class="ink none" stroke-width="2" opacity="0.7"/>
+  <path d="M530 268 C538 282 538 300 532 314" class="ink none" stroke-width="2" opacity="0.7"/>
+  <path d="M150 360 q6 -6 12 0 M210 366 q6 -5 12 0" class="ink none" stroke-width="1.6" opacity="0.6"/>
+
+  <!-- stamp -->
+  <g transform="translate(26 30)">
+    <rect width="140" height="34" rx="3" class="none" stroke="#D96B38" stroke-width="2.4"/>
+    <text x="70" y="22" text-anchor="middle" class="stamp" font-size="13" fill="#D96B38">LEARNER · 03</text>
+  </g>
+
+  <rect width="640" height="420" filter="url(#pt-grain)" style="pointer-events:none"/>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "name": "A/OS · License, Please",
+  "short_name": "A/OS",
+  "description": "A/OS 审理终端与成长营便携模式",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#E6E8EC",
+  "background_color": "#F3E2C6",
+  "icons": [
+    {
+      "src": "./pda-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./pda-icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

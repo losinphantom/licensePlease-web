@@ -1,0 +1,2292 @@
+{
+  "canvasHeight": 1152,
+  "canvasWidth": 864,
+  "character": "xiaoke",
+  "landmarks": {
+    "chestBroochPivot": [
+      435,
+      568
+    ],
+    "chin": [
+      441,
+      486
+    ],
+    "crownTopY": 97,
+    "eyeL": [
+      494,
+      356
+    ],
+    "eyeR": [
+      377,
+      370
+    ],
+    "faceHeight": 279,
+    "headDecoPivot": [
+      583,
+      213
+    ],
+    "headPivot": [
+      435,
+      367
+    ],
+    "mouth": [
+      439,
+      443
+    ],
+    "neckPivot": [
+      441,
+      516
+    ],
+    "nose": [
+      430,
+      412
+    ],
+    "shoulderL": [
+      654,
+      611
+    ],
+    "shoulderR": [
+      209,
+      611
+    ],
+    "waistPivot": [
+      435,
+      952
+    ]
+  },
+  "palette": [
+    "#F3E2C6",
+    "#DC6E3E",
+    "#221A15"
+  ],
+  "parts": [
+    {
+      "bounds": [
+        60,
+        97,
+        741,
+        1057
+      ],
+      "deformBounds": [
+        -2,
+        -8,
+        872,
+        1168
+      ],
+      "explodeZ": -4.7,
+      "file": "parts/back_hair.png",
+      "group": "hair",
+      "id": "back_hair",
+      "label": "back hair",
+      "meshCols": 16,
+      "meshRows": 18,
+      "parallax": -0.45,
+      "pivot": [
+        0.4925775978407557,
+        0.1021759697256386
+      ],
+      "role": "back_hair",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 0
+    },
+    {
+      "bounds": [
+        76,
+        545,
+        280,
+        609
+      ],
+      "deformBounds": [
+        -6,
+        8,
+        876,
+        1152
+      ],
+      "explodeZ": -3.7,
+      "file": "parts/arm_R.png",
+      "group": "body",
+      "id": "arm_R",
+      "label": "arm R",
+      "meshCols": 10,
+      "meshRows": 14,
+      "parallax": -0.22,
+      "pivot": [
+        0.475,
+        0.10837438423645321
+      ],
+      "role": "arm",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 10
+    },
+    {
+      "bounds": [
+        530,
+        562,
+        256,
+        592
+      ],
+      "deformBounds": [
+        11,
+        -7,
+        783,
+        1167
+      ],
+      "explodeZ": -3.6,
+      "file": "parts/arm_L.png",
+      "group": "body",
+      "id": "arm_L",
+      "label": "arm L",
+      "meshCols": 10,
+      "meshRows": 14,
+      "parallax": -0.22,
+      "pivot": [
+        0.484375,
+        0.08277027027027027
+      ],
+      "role": "arm",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 11
+    },
+    {
+      "bounds": [
+        204,
+        408,
+        461,
+        400
+      ],
+      "deformBounds": [
+        -6,
+        -6,
+        860,
+        858
+      ],
+      "explodeZ": -2.7,
+      "file": "parts/body_inner.png",
+      "group": "body",
+      "id": "body_inner",
+      "label": "body inner",
+      "meshCols": 16,
+      "meshRows": 36,
+      "parallax": -0.15,
+      "pivot": [
+        0.5140997830802603,
+        0.27
+      ],
+      "role": "body_inner",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 8,
+      "zIndex": 20
+    },
+    {
+      "bounds": [
+        395,
+        430,
+        103,
+        76
+      ],
+      "deformBounds": [
+        -2,
+        -7,
+        508,
+        519
+      ],
+      "explodeZ": -2.6,
+      "file": "parts/neck_shadow.png",
+      "group": "body",
+      "id": "neck_shadow",
+      "label": "neck shadow",
+      "meshCols": 8,
+      "meshRows": 5,
+      "parallax": 0.18,
+      "pivot": [
+        0.44660194174757284,
+        0.868421052631579
+      ],
+      "role": "neck_shadow",
+      "side": "C",
+      "stencilTestBit": 8,
+      "stencilWriteBit": 0,
+      "zIndex": 21
+    },
+    {
+      "bounds": [
+        209,
+        540,
+        441,
+        614
+      ],
+      "deformBounds": [
+        203,
+        534,
+        453,
+        626
+      ],
+      "explodeZ": -2.5,
+      "file": "parts/outer_torso.png",
+      "group": "body",
+      "id": "outer_torso",
+      "label": "outer torso",
+      "meshCols": 14,
+      "meshRows": 16,
+      "parallax": -0.12,
+      "pivot": [
+        0.5124716553287982,
+        0.26547231270358307
+      ],
+      "role": "outer_torso",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 22
+    },
+    {
+      "bounds": [
+        342,
+        483,
+        209,
+        156
+      ],
+      "deformBounds": [
+        336,
+        477,
+        222,
+        168
+      ],
+      "explodeZ": -2.4,
+      "file": "parts/collar.png",
+      "group": "body",
+      "id": "collar",
+      "label": "collar",
+      "meshCols": 12,
+      "meshRows": 8,
+      "parallax": -0.1,
+      "pivot": [
+        0.47368421052631576,
+        0.21153846153846154
+      ],
+      "role": "collar",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 23
+    },
+    {
+      "bounds": [
+        336,
+        577,
+        100,
+        169
+      ],
+      "deformBounds": [
+        328,
+        570,
+        116,
+        182
+      ],
+      "explodeZ": -1.4,
+      "file": "parts/chest_ribbon_R.png",
+      "group": "accessory",
+      "id": "chest_ribbon_R",
+      "label": "chest ribbon R",
+      "meshCols": 6,
+      "meshRows": 14,
+      "parallax": 0.22,
+      "pivot": [
+        0.96,
+        0.01775147928994083
+      ],
+      "role": "chest_deco",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 33
+    },
+    {
+      "bounds": [
+        433,
+        596,
+        72,
+        134
+      ],
+      "deformBounds": [
+        425,
+        590,
+        87,
+        148
+      ],
+      "explodeZ": -1.3,
+      "file": "parts/chest_ribbon_L.png",
+      "group": "accessory",
+      "id": "chest_ribbon_L",
+      "label": "chest ribbon L",
+      "meshCols": 6,
+      "meshRows": 14,
+      "parallax": 0.22,
+      "pivot": [
+        0.19444444444444445,
+        0.06716417910447761
+      ],
+      "role": "chest_deco",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 34
+    },
+    {
+      "bounds": [
+        390,
+        525,
+        95,
+        95
+      ],
+      "deformBounds": [
+        384,
+        519,
+        107,
+        107
+      ],
+      "explodeZ": -1.2,
+      "file": "parts/chest_brooch.png",
+      "group": "accessory",
+      "id": "chest_brooch",
+      "label": "chest brooch",
+      "meshCols": 10,
+      "meshRows": 10,
+      "parallax": 0.22,
+      "pivot": [
+        0.47368421052631576,
+        0.45263157894736844
+      ],
+      "role": "chest_deco",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 35
+    },
+    {
+      "bounds": [
+        306,
+        155,
+        252,
+        336
+      ],
+      "deformBounds": [
+        4,
+        -8,
+        722,
+        606
+      ],
+      "explodeZ": -0.7,
+      "file": "parts/face_base.png",
+      "group": "face",
+      "id": "face_base",
+      "label": "face base",
+      "meshCols": 16,
+      "meshRows": 16,
+      "parallax": 0.2,
+      "pivot": [
+        0.5119047619047619,
+        0.6309523809523809
+      ],
+      "role": "face_base",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 16,
+      "zIndex": 40
+    },
+    {
+      "bounds": [
+        349,
+        243,
+        170,
+        143
+      ],
+      "defaultOpacity": 0,
+      "deformBounds": [
+        343,
+        237,
+        182,
+        155
+      ],
+      "explodeZ": -0.6,
+      "file": "parts/forehead_shadow.png",
+      "group": "face",
+      "id": "forehead_shadow",
+      "label": "forehead shadow",
+      "meshCols": 10,
+      "meshRows": 8,
+      "parallax": 0.2,
+      "pivot": [
+        0.5058823529411764,
+        0.6433566433566433
+      ],
+      "role": "forehead_shadow",
+      "side": "C",
+      "stencilTestBit": 16,
+      "stencilWriteBit": 0,
+      "zIndex": 41
+    },
+    {
+      "bounds": [
+        428,
+        408,
+        7,
+        11
+      ],
+      "deformBounds": [
+        422,
+        402,
+        19,
+        23
+      ],
+      "explodeZ": -0.4,
+      "file": "parts/nose_tip.png",
+      "group": "face",
+      "id": "nose_tip",
+      "label": "nose tip",
+      "meshCols": 2,
+      "meshRows": 2,
+      "parallax": 1.18,
+      "pivot": [
+        0.42857142857142855,
+        0.36363636363636365
+      ],
+      "role": "nose",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 43
+    },
+    {
+      "bounds": [
+        358,
+        387,
+        55,
+        32
+      ],
+      "deformBounds": [
+        352,
+        381,
+        67,
+        44
+      ],
+      "explodeZ": -0.3,
+      "file": "parts/cheek_hatch_R.png",
+      "group": "face",
+      "id": "cheek_hatch_R",
+      "label": "cheek hatch R",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.55,
+      "pivot": [
+        0.21818181818181817,
+        0.40625
+      ],
+      "role": "cheek_blush",
+      "side": "R",
+      "slotOnly": [
+        "shy",
+        "flustered"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 44
+    },
+    {
+      "bounds": [
+        359,
+        398,
+        32,
+        19
+      ],
+      "deformBounds": [
+        353,
+        392,
+        44,
+        32
+      ],
+      "explodeZ": -0.3,
+      "file": "parts/cheek_hatch_light_R.png",
+      "group": "face",
+      "id": "cheek_hatch_light_R",
+      "label": "Light cheek hatch R",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.55,
+      "pivot": [
+        0.46875,
+        0.47368421052631576
+      ],
+      "role": "cheek_blush",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 44
+    },
+    {
+      "bounds": [
+        456,
+        373,
+        64,
+        28
+      ],
+      "deformBounds": [
+        450,
+        367,
+        76,
+        40
+      ],
+      "explodeZ": -0.2,
+      "file": "parts/cheek_hatch_L.png",
+      "group": "face",
+      "id": "cheek_hatch_L",
+      "label": "cheek hatch L",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.55,
+      "pivot": [
+        0.6875,
+        0.8214285714285714
+      ],
+      "role": "cheek_blush",
+      "side": "L",
+      "slotOnly": [
+        "shy",
+        "flustered"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 45
+    },
+    {
+      "bounds": [
+        483,
+        381,
+        34,
+        20
+      ],
+      "deformBounds": [
+        477,
+        375,
+        46,
+        32
+      ],
+      "explodeZ": -0.2,
+      "file": "parts/cheek_hatch_light_L.png",
+      "group": "face",
+      "id": "cheek_hatch_light_L",
+      "label": "Light cheek hatch L",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.55,
+      "pivot": [
+        0.4411764705882353,
+        0.45
+      ],
+      "role": "cheek_blush",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 45
+    },
+    {
+      "bounds": [
+        341,
+        356,
+        57,
+        32
+      ],
+      "deformBounds": [
+        334,
+        350,
+        70,
+        44
+      ],
+      "explodeZ": 0.3,
+      "file": "parts/sclera_R.png",
+      "group": "eye",
+      "id": "sclera_R",
+      "label": "sclera R",
+      "meshCols": 8,
+      "meshRows": 6,
+      "parallax": 0.62,
+      "pivot": [
+        0.631578947368421,
+        0.4375
+      ],
+      "role": "eye_sclera",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 2,
+      "zIndex": 50
+    },
+    {
+      "bounds": [
+        466,
+        341,
+        58,
+        31
+      ],
+      "deformBounds": [
+        460,
+        335,
+        70,
+        43
+      ],
+      "explodeZ": 0.4,
+      "file": "parts/sclera_L.png",
+      "group": "eye",
+      "id": "sclera_L",
+      "label": "sclera L",
+      "meshCols": 8,
+      "meshRows": 6,
+      "parallax": 0.62,
+      "pivot": [
+        0.4827586206896552,
+        0.4838709677419355
+      ],
+      "role": "eye_sclera",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 1,
+      "zIndex": 51
+    },
+    {
+      "bounds": [
+        355,
+        342,
+        40,
+        45
+      ],
+      "deformBounds": [
+        349,
+        336,
+        52,
+        57
+      ],
+      "explodeZ": 0.5,
+      "file": "parts/hollow_iris_R.png",
+      "group": "eye",
+      "id": "hollow_iris_R",
+      "label": "hollow iris R",
+      "meshCols": 8,
+      "meshRows": 8,
+      "parallax": 0.66,
+      "pivot": [
+        0.55,
+        0.6222222222222222
+      ],
+      "role": "eye_iris",
+      "side": "R",
+      "slotOnly": [
+        "hollow"
+      ],
+      "stencilTestBit": 2,
+      "stencilWriteBit": 0,
+      "zIndex": 52
+    },
+    {
+      "bounds": [
+        354,
+        349,
+        40,
+        37
+      ],
+      "deformBounds": [
+        348,
+        343,
+        53,
+        50
+      ],
+      "explodeZ": 0.5,
+      "file": "parts/iris_R_neutral.png",
+      "group": "eye",
+      "id": "iris_R_neutral",
+      "label": "iris R neutral",
+      "meshCols": 8,
+      "meshRows": 8,
+      "parallax": 0.66,
+      "pivot": [
+        0.575,
+        0.5675675675675675
+      ],
+      "role": "eye_iris",
+      "side": "R",
+      "stencilTestBit": 2,
+      "stencilWriteBit": 0,
+      "zIndex": 52
+    },
+    {
+      "bounds": [
+        355,
+        351,
+        40,
+        36
+      ],
+      "deformBounds": [
+        348,
+        345,
+        53,
+        49
+      ],
+      "explodeZ": 0.5,
+      "file": "parts/spiral_iris_R.png",
+      "group": "eye",
+      "id": "spiral_iris_R",
+      "label": "spiral iris R",
+      "meshCols": 8,
+      "meshRows": 8,
+      "parallax": 0.68,
+      "pivot": [
+        0.55,
+        0.5277777777777778
+      ],
+      "role": "eye_special",
+      "side": "R",
+      "slotOnly": [
+        "spiral"
+      ],
+      "stencilTestBit": 2,
+      "stencilWriteBit": 0,
+      "zIndex": 52
+    },
+    {
+      "bounds": [
+        472,
+        325,
+        40,
+        47
+      ],
+      "deformBounds": [
+        466,
+        319,
+        52,
+        59
+      ],
+      "explodeZ": 0.6,
+      "file": "parts/hollow_iris_L.png",
+      "group": "eye",
+      "id": "hollow_iris_L",
+      "label": "hollow iris L",
+      "meshCols": 8,
+      "meshRows": 8,
+      "parallax": 0.66,
+      "pivot": [
+        0.55,
+        0.6595744680851063
+      ],
+      "role": "eye_iris",
+      "side": "L",
+      "slotOnly": [
+        "hollow"
+      ],
+      "stencilTestBit": 1,
+      "stencilWriteBit": 0,
+      "zIndex": 53
+    },
+    {
+      "bounds": [
+        472,
+        333,
+        41,
+        39
+      ],
+      "deformBounds": [
+        466,
+        326,
+        53,
+        53
+      ],
+      "explodeZ": 0.6,
+      "file": "parts/iris_L_neutral.png",
+      "group": "eye",
+      "id": "iris_L_neutral",
+      "label": "iris L neutral",
+      "meshCols": 8,
+      "meshRows": 8,
+      "parallax": 0.66,
+      "pivot": [
+        0.5365853658536586,
+        0.5897435897435898
+      ],
+      "role": "eye_iris",
+      "side": "L",
+      "stencilTestBit": 1,
+      "stencilWriteBit": 0,
+      "zIndex": 53
+    },
+    {
+      "bounds": [
+        473,
+        335,
+        40,
+        38
+      ],
+      "deformBounds": [
+        467,
+        329,
+        52,
+        50
+      ],
+      "explodeZ": 0.6,
+      "file": "parts/spiral_iris_L.png",
+      "group": "eye",
+      "id": "spiral_iris_L",
+      "label": "spiral iris L",
+      "meshCols": 8,
+      "meshRows": 8,
+      "parallax": 0.68,
+      "pivot": [
+        0.525,
+        0.5526315789473685
+      ],
+      "role": "eye_special",
+      "side": "L",
+      "slotOnly": [
+        "spiral"
+      ],
+      "stencilTestBit": 1,
+      "stencilWriteBit": 0,
+      "zIndex": 53
+    },
+    {
+      "bounds": [
+        358,
+        367,
+        11,
+        10
+      ],
+      "deformBounds": [
+        352,
+        361,
+        23,
+        22
+      ],
+      "explodeZ": 0.9,
+      "file": "parts/highlight_R_base.png",
+      "group": "eye",
+      "id": "highlight_R_base",
+      "label": "highlight R base",
+      "meshCols": 4,
+      "meshRows": 4,
+      "parallax": 0.7,
+      "pivot": [
+        0.45454545454545453,
+        0.5
+      ],
+      "role": "eye_highlight",
+      "side": "R",
+      "stencilTestBit": 2,
+      "stencilWriteBit": 0,
+      "zIndex": 56
+    },
+    {
+      "bounds": [
+        473,
+        354,
+        11,
+        10
+      ],
+      "deformBounds": [
+        466,
+        348,
+        24,
+        22
+      ],
+      "explodeZ": 1,
+      "file": "parts/highlight_L_base.png",
+      "group": "eye",
+      "id": "highlight_L_base",
+      "label": "highlight L base",
+      "meshCols": 4,
+      "meshRows": 4,
+      "parallax": 0.7,
+      "pivot": [
+        0.45454545454545453,
+        0.4
+      ],
+      "role": "eye_highlight",
+      "side": "L",
+      "stencilTestBit": 1,
+      "stencilWriteBit": 0,
+      "zIndex": 57
+    },
+    {
+      "bounds": [
+        347,
+        375,
+        48,
+        18
+      ],
+      "deformBounds": [
+        341,
+        369,
+        61,
+        30
+      ],
+      "explodeZ": 1.1,
+      "file": "parts/teary_wet_R.png",
+      "group": "eye",
+      "id": "teary_wet_R",
+      "label": "teary wet R",
+      "meshCols": 5,
+      "meshRows": 4,
+      "parallax": 0.68,
+      "pivot": [
+        0.625,
+        -0.2777777777777778
+      ],
+      "role": "eye_special",
+      "side": "R",
+      "slotOnly": [
+        "teary"
+      ],
+      "stencilTestBit": 2,
+      "stencilWriteBit": 0,
+      "zIndex": 58
+    },
+    {
+      "bounds": [
+        473,
+        357,
+        49,
+        18
+      ],
+      "deformBounds": [
+        467,
+        350,
+        61,
+        32
+      ],
+      "explodeZ": 1.2,
+      "file": "parts/teary_wet_L.png",
+      "group": "eye",
+      "id": "teary_wet_L",
+      "label": "teary wet L",
+      "meshCols": 5,
+      "meshRows": 4,
+      "parallax": 0.68,
+      "pivot": [
+        0.42857142857142855,
+        -0.05555555555555555
+      ],
+      "role": "eye_special",
+      "side": "L",
+      "slotOnly": [
+        "teary"
+      ],
+      "stencilTestBit": 1,
+      "stencilWriteBit": 0,
+      "zIndex": 59
+    },
+    {
+      "bounds": [
+        333,
+        349,
+        74,
+        42
+      ],
+      "deformBounds": [
+        327,
+        343,
+        86,
+        54
+      ],
+      "explodeZ": 1.5,
+      "file": "parts/deadpan_lashes_R.png",
+      "group": "eye",
+      "id": "deadpan_lashes_R",
+      "label": "deadpan lashes R",
+      "meshCols": 8,
+      "meshRows": 5,
+      "parallax": 0.7,
+      "pivot": [
+        0.5945945945945946,
+        0.5
+      ],
+      "role": "eye_lash_upper",
+      "side": "R",
+      "slotOnly": [
+        "deadpan"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 62
+    },
+    {
+      "bounds": [
+        316,
+        344,
+        91,
+        47
+      ],
+      "deformBounds": [
+        310,
+        338,
+        103,
+        59
+      ],
+      "explodeZ": 1.5,
+      "file": "parts/lashes_R_base.png",
+      "group": "eye",
+      "id": "lashes_R_base",
+      "label": "lashes R base",
+      "meshCols": 8,
+      "meshRows": 5,
+      "parallax": 0.7,
+      "pivot": [
+        0.6703296703296703,
+        0.5531914893617021
+      ],
+      "role": "eye_lash_upper",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 62
+    },
+    {
+      "bounds": [
+        316,
+        347,
+        90,
+        44
+      ],
+      "deformBounds": [
+        310,
+        341,
+        103,
+        57
+      ],
+      "explodeZ": 1.5,
+      "file": "parts/reading_lashes_R.png",
+      "group": "eye",
+      "id": "reading_lashes_R",
+      "label": "reading lashes R",
+      "meshCols": 8,
+      "meshRows": 5,
+      "parallax": 0.7,
+      "pivot": [
+        0.6777777777777778,
+        0.5227272727272727
+      ],
+      "role": "eye_lash_upper",
+      "side": "R",
+      "slotOnly": [
+        "reading"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 62
+    },
+    {
+      "bounds": [
+        456,
+        333,
+        82,
+        41
+      ],
+      "deformBounds": [
+        450,
+        326,
+        94,
+        54
+      ],
+      "explodeZ": 1.6,
+      "file": "parts/deadpan_lashes_L.png",
+      "group": "eye",
+      "id": "deadpan_lashes_L",
+      "label": "deadpan lashes L",
+      "meshCols": 8,
+      "meshRows": 5,
+      "parallax": 0.7,
+      "pivot": [
+        0.4634146341463415,
+        0.5609756097560976
+      ],
+      "role": "eye_lash_upper",
+      "side": "L",
+      "slotOnly": [
+        "deadpan"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 63
+    },
+    {
+      "bounds": [
+        453,
+        324,
+        93,
+        50
+      ],
+      "deformBounds": [
+        446,
+        318,
+        107,
+        62
+      ],
+      "explodeZ": 1.6,
+      "file": "parts/lashes_L_base.png",
+      "group": "eye",
+      "id": "lashes_L_base",
+      "label": "lashes L base",
+      "meshCols": 8,
+      "meshRows": 5,
+      "parallax": 0.7,
+      "pivot": [
+        0.44086021505376344,
+        0.64
+      ],
+      "role": "eye_lash_upper",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 63
+    },
+    {
+      "bounds": [
+        455,
+        329,
+        90,
+        46
+      ],
+      "deformBounds": [
+        449,
+        322,
+        102,
+        59
+      ],
+      "explodeZ": 1.6,
+      "file": "parts/reading_lashes_L.png",
+      "group": "eye",
+      "id": "reading_lashes_L",
+      "label": "reading lashes L",
+      "meshCols": 8,
+      "meshRows": 5,
+      "parallax": 0.7,
+      "pivot": [
+        0.43333333333333335,
+        0.5869565217391305
+      ],
+      "role": "eye_lash_upper",
+      "side": "L",
+      "slotOnly": [
+        "reading"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 63
+    },
+    {
+      "bounds": [
+        333,
+        366,
+        74,
+        21
+      ],
+      "deformBounds": [
+        327,
+        360,
+        86,
+        33
+      ],
+      "explodeZ": 1.9,
+      "file": "parts/eye_blink_R.png",
+      "group": "eye",
+      "id": "eye_blink_R",
+      "label": "Natural blink R",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.7,
+      "pivot": [
+        0.5945945945945946,
+        0.2857142857142857
+      ],
+      "role": "eye_closed",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 66
+    },
+    {
+      "bounds": [
+        321,
+        352,
+        84,
+        27
+      ],
+      "deformBounds": [
+        315,
+        346,
+        96,
+        39
+      ],
+      "explodeZ": 1.9,
+      "file": "parts/eye_laugh_R.png",
+      "group": "eye",
+      "id": "eye_laugh_R",
+      "label": "Laugh closed eye R",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.7,
+      "pivot": [
+        0.6666666666666666,
+        0.37037037037037035
+      ],
+      "role": "eye_closed",
+      "side": "R",
+      "slotOnly": [
+        "laugh"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 66
+    },
+    {
+      "bounds": [
+        461,
+        344,
+        74,
+        24
+      ],
+      "deformBounds": [
+        455,
+        338,
+        86,
+        36
+      ],
+      "explodeZ": 2,
+      "file": "parts/eye_blink_L.png",
+      "group": "eye",
+      "id": "eye_blink_L",
+      "label": "Natural blink L",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.7,
+      "pivot": [
+        0.3918918918918919,
+        0.5416666666666666
+      ],
+      "role": "eye_closed",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 67
+    },
+    {
+      "bounds": [
+        460,
+        331,
+        81,
+        33
+      ],
+      "deformBounds": [
+        454,
+        324,
+        93,
+        46
+      ],
+      "explodeZ": 2,
+      "file": "parts/eye_laugh_L.png",
+      "group": "eye",
+      "id": "eye_laugh_L",
+      "label": "Laugh closed eye L",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.7,
+      "pivot": [
+        0.37037037037037035,
+        0.48484848484848486
+      ],
+      "role": "eye_closed",
+      "side": "L",
+      "slotOnly": [
+        "laugh"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 67
+    },
+    {
+      "bounds": [
+        346,
+        378,
+        19,
+        25
+      ],
+      "deformBounds": [
+        340,
+        372,
+        31,
+        37
+      ],
+      "explodeZ": 2.1,
+      "file": "parts/teary_tear_R.png",
+      "group": "eye",
+      "id": "teary_tear_R",
+      "label": "teary tear R",
+      "meshCols": 5,
+      "meshRows": 6,
+      "parallax": 0.72,
+      "pivot": [
+        0.47368421052631576,
+        0.2
+      ],
+      "role": "eye_tear",
+      "side": "R",
+      "slotOnly": [
+        "teary"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 68
+    },
+    {
+      "bounds": [
+        384,
+        418,
+        109,
+        39
+      ],
+      "deformBounds": [
+        378,
+        412,
+        121,
+        51
+      ],
+      "explodeZ": 2.3,
+      "file": "parts/grin_mouth_cavity.png",
+      "group": "mouth",
+      "id": "grin_mouth_cavity",
+      "label": "grin mouth cavity",
+      "meshCols": 8,
+      "meshRows": 6,
+      "parallax": 0.85,
+      "pivot": [
+        0.5045871559633027,
+        0.6410256410256411
+      ],
+      "role": "mouth_cavity",
+      "side": "C",
+      "slotOnly": [
+        "grin"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 4,
+      "zIndex": 70
+    },
+    {
+      "bounds": [
+        412,
+        422,
+        61,
+        49
+      ],
+      "deformBounds": [
+        406,
+        416,
+        73,
+        61
+      ],
+      "explodeZ": 2.3,
+      "file": "parts/laugh_mouth_cavity.png",
+      "group": "mouth",
+      "id": "laugh_mouth_cavity",
+      "label": "laugh mouth cavity",
+      "meshCols": 8,
+      "meshRows": 6,
+      "parallax": 0.85,
+      "pivot": [
+        0.4426229508196721,
+        0.42857142857142855
+      ],
+      "role": "mouth_cavity",
+      "side": "C",
+      "slotOnly": [
+        "laugh"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 4,
+      "zIndex": 70
+    },
+    {
+      "bounds": [
+        424,
+        432,
+        29,
+        28
+      ],
+      "deformBounds": [
+        418,
+        426,
+        41,
+        40
+      ],
+      "explodeZ": 2.3,
+      "file": "parts/mouth_open.png",
+      "group": "mouth",
+      "id": "mouth_open",
+      "label": "mouth open",
+      "meshCols": 8,
+      "meshRows": 6,
+      "parallax": 0.85,
+      "pivot": [
+        0.5172413793103449,
+        0.39285714285714285
+      ],
+      "role": "mouth_cavity",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 4,
+      "zIndex": 70
+    },
+    {
+      "bounds": [
+        397,
+        427,
+        82,
+        30
+      ],
+      "deformBounds": [
+        391,
+        421,
+        94,
+        42
+      ],
+      "explodeZ": 2.5,
+      "file": "parts/grin_mouth_teeth.png",
+      "group": "mouth",
+      "id": "grin_mouth_teeth",
+      "label": "grin mouth teeth",
+      "meshCols": 8,
+      "meshRows": 6,
+      "parallax": 0.85,
+      "pivot": [
+        0.5121951219512195,
+        0.5333333333333333
+      ],
+      "role": "mouth_teeth",
+      "side": "C",
+      "slotOnly": [
+        "grin"
+      ],
+      "stencilTestBit": 4,
+      "stencilWriteBit": 0,
+      "zIndex": 72
+    },
+    {
+      "bounds": [
+        424,
+        440,
+        32,
+        11
+      ],
+      "deformBounds": [
+        418,
+        434,
+        44,
+        23
+      ],
+      "explodeZ": 2.7,
+      "file": "parts/mouth_annoyed.png",
+      "group": "mouth",
+      "id": "mouth_annoyed",
+      "label": "mouth annoyed",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.85,
+      "pivot": [
+        0.46875,
+        0.2727272727272727
+      ],
+      "role": "mouth_lip",
+      "side": "C",
+      "slotOnly": [
+        "annoyed"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 74
+    },
+    {
+      "bounds": [
+        420,
+        437,
+        40,
+        12
+      ],
+      "deformBounds": [
+        414,
+        431,
+        52,
+        24
+      ],
+      "explodeZ": 2.7,
+      "file": "parts/mouth_calm.png",
+      "group": "mouth",
+      "id": "mouth_calm",
+      "label": "mouth calm",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.85,
+      "pivot": [
+        0.475,
+        0.5
+      ],
+      "role": "mouth_lip",
+      "side": "C",
+      "slotOnly": [
+        "calm"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 74
+    },
+    {
+      "bounds": [
+        425,
+        440,
+        27,
+        8
+      ],
+      "deformBounds": [
+        419,
+        434,
+        39,
+        21
+      ],
+      "explodeZ": 2.7,
+      "file": "parts/mouth_closed.png",
+      "group": "mouth",
+      "id": "mouth_closed",
+      "label": "mouth closed",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.85,
+      "pivot": [
+        0.5185185185185185,
+        0.375
+      ],
+      "role": "mouth_lip",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 74
+    },
+    {
+      "bounds": [
+        424,
+        436,
+        31,
+        14
+      ],
+      "deformBounds": [
+        418,
+        430,
+        43,
+        26
+      ],
+      "explodeZ": 2.7,
+      "file": "parts/mouth_flustered.png",
+      "group": "mouth",
+      "id": "mouth_flustered",
+      "label": "mouth flustered",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.85,
+      "pivot": [
+        0.4838709677419355,
+        0.5
+      ],
+      "role": "mouth_lip",
+      "side": "C",
+      "slotOnly": [
+        "flustered"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 74
+    },
+    {
+      "bounds": [
+        417,
+        431,
+        45,
+        15
+      ],
+      "deformBounds": [
+        411,
+        425,
+        58,
+        27
+      ],
+      "explodeZ": 2.7,
+      "file": "parts/mouth_gentle.png",
+      "group": "mouth",
+      "id": "mouth_gentle",
+      "label": "mouth gentle",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.85,
+      "pivot": [
+        0.4888888888888889,
+        0.8
+      ],
+      "role": "mouth_lip",
+      "side": "C",
+      "slotOnly": [
+        "gentle"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 74
+    },
+    {
+      "bounds": [
+        425,
+        436,
+        28,
+        17
+      ],
+      "deformBounds": [
+        419,
+        430,
+        40,
+        29
+      ],
+      "explodeZ": 2.7,
+      "file": "parts/mouth_pout.png",
+      "group": "mouth",
+      "id": "mouth_pout",
+      "label": "mouth pout",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.85,
+      "pivot": [
+        0.5,
+        0.4117647058823529
+      ],
+      "role": "mouth_lip",
+      "side": "C",
+      "slotOnly": [
+        "tsun"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 74
+    },
+    {
+      "bounds": [
+        419,
+        439,
+        44,
+        13
+      ],
+      "deformBounds": [
+        413,
+        433,
+        56,
+        25
+      ],
+      "explodeZ": 2.7,
+      "file": "parts/mouth_sad.png",
+      "group": "mouth",
+      "id": "mouth_sad",
+      "label": "mouth sad",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.85,
+      "pivot": [
+        0.45454545454545453,
+        0.3076923076923077
+      ],
+      "role": "mouth_lip",
+      "side": "C",
+      "slotOnly": [
+        "sad"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 74
+    },
+    {
+      "bounds": [
+        423,
+        436,
+        35,
+        13
+      ],
+      "deformBounds": [
+        417,
+        430,
+        47,
+        25
+      ],
+      "explodeZ": 2.7,
+      "file": "parts/mouth_shy.png",
+      "group": "mouth",
+      "id": "mouth_shy",
+      "label": "mouth shy",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.85,
+      "pivot": [
+        0.45714285714285713,
+        0.5384615384615384
+      ],
+      "role": "mouth_lip",
+      "side": "C",
+      "slotOnly": [
+        "shy"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 74
+    },
+    {
+      "bounds": [
+        416,
+        433,
+        46,
+        14
+      ],
+      "deformBounds": [
+        410,
+        427,
+        58,
+        26
+      ],
+      "explodeZ": 2.7,
+      "file": "parts/mouth_smile.png",
+      "group": "mouth",
+      "id": "mouth_smile",
+      "label": "mouth smile",
+      "meshCols": 8,
+      "meshRows": 4,
+      "parallax": 0.85,
+      "pivot": [
+        0.5,
+        0.7142857142857143
+      ],
+      "role": "mouth_lip",
+      "side": "C",
+      "slotOnly": [
+        "biz"
+      ],
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 74
+    },
+    {
+      "bounds": [
+        332,
+        325,
+        68,
+        15
+      ],
+      "deformBounds": [
+        326,
+        319,
+        80,
+        27
+      ],
+      "explodeZ": 3.3,
+      "file": "parts/brow_R_base.png",
+      "group": "face",
+      "id": "brow_R_base",
+      "label": "brow R base",
+      "meshCols": 8,
+      "meshRows": 3,
+      "parallax": 0.74,
+      "pivot": [
+        0.5,
+        0.26666666666666666
+      ],
+      "role": "brow",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 80
+    },
+    {
+      "bounds": [
+        448,
+        304,
+        71,
+        31
+      ],
+      "deformBounds": [
+        442,
+        298,
+        84,
+        43
+      ],
+      "explodeZ": 3.4,
+      "file": "parts/brow_L_base.png",
+      "group": "face",
+      "id": "brow_L_base",
+      "label": "brow L base",
+      "meshCols": 8,
+      "meshRows": 3,
+      "parallax": 0.74,
+      "pivot": [
+        0.4084507042253521,
+        0.45161290322580644
+      ],
+      "role": "brow",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 81
+    },
+    {
+      "bounds": [
+        184,
+        121,
+        230,
+        714
+      ],
+      "deformBounds": [
+        2,
+        -4,
+        741,
+        847
+      ],
+      "explodeZ": 4.3,
+      "file": "parts/hair_side_R.png",
+      "group": "hair",
+      "id": "hair_side_R",
+      "label": "hair side R",
+      "meshCols": 10,
+      "meshRows": 18,
+      "parallax": 0.48,
+      "pivot": [
+        0.6347826086956522,
+        0.12184873949579836
+      ],
+      "role": "hair_side",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 90
+    },
+    {
+      "bounds": [
+        482,
+        187,
+        186,
+        652
+      ],
+      "deformBounds": [
+        100,
+        58,
+        761,
+        1023
+      ],
+      "explodeZ": 4.4,
+      "file": "parts/hair_side_L.png",
+      "group": "hair",
+      "id": "hair_side_L",
+      "label": "hair side L",
+      "meshCols": 10,
+      "meshRows": 18,
+      "parallax": 0.48,
+      "pivot": [
+        0.24731182795698925,
+        0.04294478527607362
+      ],
+      "role": "hair_side",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 91
+    },
+    {
+      "bounds": [
+        217,
+        97,
+        395,
+        402
+      ],
+      "deformBounds": [
+        211,
+        91,
+        409,
+        414
+      ],
+      "explodeZ": 4.5,
+      "file": "parts/hair_bangs.png",
+      "group": "hair",
+      "id": "hair_bangs",
+      "label": "hair bangs",
+      "meshCols": 14,
+      "meshRows": 14,
+      "parallax": 0.82,
+      "pivot": [
+        0.5265822784810127,
+        0.1791044776119403
+      ],
+      "role": "hair_bangs",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 32,
+      "zIndex": 92
+    },
+    {
+      "bounds": [
+        558,
+        379,
+        30,
+        105
+      ],
+      "deformBounds": [
+        552,
+        373,
+        42,
+        118
+      ],
+      "explodeZ": 5.4,
+      "file": "parts/head_tassel_R.png",
+      "group": "accessory",
+      "id": "head_tassel_R",
+      "label": "head tassel R",
+      "meshCols": 6,
+      "meshRows": 14,
+      "parallax": 0.68,
+      "pivot": [
+        0.5,
+        0.3047619047619048
+      ],
+      "role": "head_deco",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 101
+    },
+    {
+      "bounds": [
+        604,
+        349,
+        58,
+        153
+      ],
+      "deformBounds": [
+        597,
+        343,
+        71,
+        165
+      ],
+      "explodeZ": 5.5,
+      "file": "parts/head_tassel_L.png",
+      "group": "accessory",
+      "id": "head_tassel_L",
+      "label": "head tassel L",
+      "meshCols": 6,
+      "meshRows": 14,
+      "parallax": 0.68,
+      "pivot": [
+        0.39655172413793105,
+        0.35294117647058826
+      ],
+      "role": "head_deco",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 102
+    },
+    {
+      "bounds": [
+        573,
+        255,
+        107,
+        211
+      ],
+      "deformBounds": [
+        566,
+        246,
+        120,
+        228
+      ],
+      "explodeZ": 5.6,
+      "file": "parts/head_ribbon.png",
+      "group": "accessory",
+      "id": "head_ribbon",
+      "label": "head ribbon",
+      "meshCols": 8,
+      "meshRows": 10,
+      "parallax": 0.68,
+      "pivot": [
+        0.3644859813084112,
+        0.11848341232227488
+      ],
+      "role": "head_deco",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 103
+    },
+    {
+      "bounds": [
+        525,
+        155,
+        115,
+        136
+      ],
+      "deformBounds": [
+        519,
+        148,
+        127,
+        150
+      ],
+      "explodeZ": 5.9,
+      "file": "parts/head_chrysanthemum.png",
+      "group": "accessory",
+      "id": "head_chrysanthemum",
+      "label": "head chrysanthemum",
+      "meshCols": 10,
+      "meshRows": 10,
+      "parallax": 0.68,
+      "pivot": [
+        0.5043478260869565,
+        0.4264705882352941
+      ],
+      "role": "head_deco",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 106
+    },
+    {
+      "bounds": [
+        131,
+        531,
+        603,
+        230
+      ],
+      "deformBounds": [
+        125,
+        525,
+        615,
+        242
+      ],
+      "explodeZ": 6.0,
+      "file": "parts/pose_arms_crossed.png",
+      "group": "body",
+      "id": "pose_arms_crossed",
+      "label": "arms crossed",
+      "meshCols": 14,
+      "meshRows": 12,
+      "parallax": 0.34,
+      "pivot": [
+        0.5041459369817579,
+        0.34782608695652173
+      ],
+      "poseOnly": "arms_crossed",
+      "role": "pose_arm",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 110
+    },
+    {
+      "bounds": [
+        131,
+        471,
+        603,
+        343
+      ],
+      "deformBounds": [
+        125,
+        465,
+        615,
+        355
+      ],
+      "explodeZ": 6.0,
+      "file": "parts/pose_hot_cup.png",
+      "group": "body",
+      "id": "pose_hot_cup",
+      "label": "hot cup",
+      "meshCols": 14,
+      "meshRows": 12,
+      "parallax": 0.42,
+      "pivot": [
+        0.5041459369817579,
+        0.40816326530612246
+      ],
+      "poseOnly": "hot_cup",
+      "role": "pose_arm",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 111
+    },
+    {
+      "bounds": [
+        105,
+        413,
+        384,
+        478
+      ],
+      "deformBounds": [
+        99,
+        407,
+        396,
+        490
+      ],
+      "explodeZ": 6.1,
+      "file": "parts/pose_giggle_arm_R.png",
+      "group": "body",
+      "id": "pose_giggle_arm_R",
+      "label": "giggle arm R",
+      "meshCols": 12,
+      "meshRows": 16,
+      "parallax": 0.62,
+      "pivot": [
+        0.2708333333333333,
+        0.41422594142259417
+      ],
+      "poseOnly": "giggle",
+      "role": "pose_arm",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 112
+    },
+    {
+      "bounds": [
+        430,
+        385,
+        347,
+        605
+      ],
+      "deformBounds": [
+        422,
+        379,
+        361,
+        617
+      ],
+      "explodeZ": 6.1,
+      "file": "parts/pose_chin_rest_arm_L.png",
+      "group": "body",
+      "id": "pose_chin_rest_arm_L",
+      "label": "chin rest arm L",
+      "meshCols": 12,
+      "meshRows": 16,
+      "parallax": 0.58,
+      "pivot": [
+        0.6455331412103746,
+        0.37355371900826445
+      ],
+      "poseOnly": "chin_rest",
+      "role": "pose_arm",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 113
+    },
+    {
+      "bounds": [
+        49,
+        211,
+        384,
+        608
+      ],
+      "deformBounds": [
+        43,
+        204,
+        396,
+        621
+      ],
+      "explodeZ": 6.2,
+      "file": "parts/pose_facepalm_arm_R.png",
+      "group": "body",
+      "id": "pose_facepalm_arm_R",
+      "label": "facepalm arm R",
+      "meshCols": 12,
+      "meshRows": 16,
+      "parallax": 0.78,
+      "pivot": [
+        0.4166666666666667,
+        0.6578947368421053
+      ],
+      "poseOnly": "facepalm",
+      "role": "pose_arm",
+      "side": "R",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 114
+    },
+    {
+      "bounds": [
+        471,
+        381,
+        294,
+        509
+      ],
+      "deformBounds": [
+        465,
+        375,
+        306,
+        522
+      ],
+      "explodeZ": 6.6,
+      "file": "parts/pose_tap_glass_arm_L.png",
+      "group": "body",
+      "id": "pose_tap_glass_arm_L",
+      "label": "tap glass arm L",
+      "meshCols": 12,
+      "meshRows": 16,
+      "parallax": 1.15,
+      "pivot": [
+        0.6224489795918368,
+        0.4518664047151277
+      ],
+      "poseOnly": "tap_glass",
+      "role": "pose_arm",
+      "side": "L",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 115
+    },
+    {
+      "bounds": [
+        396,
+        428,
+        70,
+        62
+      ],
+      "deformBounds": [
+        390,
+        419,
+        82,
+        77
+      ],
+      "explodeZ": 6.4,
+      "file": "parts/pose_hot_cup_steam.png",
+      "group": "accessory",
+      "id": "pose_hot_cup_steam",
+      "label": "hot cup steam",
+      "meshCols": 6,
+      "meshRows": 12,
+      "parallax": 0.55,
+      "pivot": [
+        0.5,
+        0.9354838709677419
+      ],
+      "poseOnly": "hot_cup",
+      "role": "pose_fx",
+      "side": "C",
+      "stencilTestBit": 0,
+      "stencilWriteBit": 0,
+      "zIndex": 116
+    }
+  ],
+  "version": 2
+}
