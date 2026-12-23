@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="pn-t pn-d">
+  <title id="pn-t">Pelican Riding a Bicycle — Standard Issue</title>
+  <desc id="pn-d">An elegant pelican rides a classic bicycle along the coast, pouch lifted, wings layered, one wing gripping the handlebar while webbed feet push the pedals.</desc>
+  <style>
+    .ink{stroke:#221A15;stroke-linecap:round;stroke-linejoin:round}
+    .paper{fill:#F4EFE6}
+    .hi{fill:#FFFDF7}
+    .clay{fill:#D96B38}
+    .blue{fill:#4A748E}
+    .none{fill:none}
+    .stamp{font-family:"Courier New",Courier,monospace;font-weight:700;letter-spacing:2px}
+  </style>
+  <defs>
+    <filter id="pn-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7"/>
+      <feColorMatrix values="0 0 0 0 0.13  0 0 0 0 0.10  0 0 0 0 0.08  0 0 0 0.10 0"/>
+    </filter>
+    <pattern id="pn-dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#D96B38" opacity="0.55"/>
+    </pattern>
+    <pattern id="pn-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#221A15" stroke-width="1" opacity="0.35"/>
+    </pattern>
+    <g id="pn-spokes" stroke="#221A15" stroke-width="1.1">
+      <line x1="0" y1="-54" x2="0" y2="54"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(15)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(30)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(45)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(60)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(75)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(90)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(105)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(120)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(135)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(150)"/>
+      <line x1="0" y1="-54" x2="0" y2="54" transform="rotate(165)"/>
+    </g>
+    <g id="pn-wheel">
+      <circle r="62" fill="#FFFDF7" fill-opacity="0.35"/>
+      <use href="#pn-spokes"/>
+      <circle r="55" fill="none" stroke="#4A748E" stroke-width="4"/>
+      <circle r="55" fill="none" stroke="#221A15" stroke-width="1.6"/>
+      <circle r="62" fill="none" stroke="#221A15" stroke-width="8"/>
+      <circle r="62" fill="none" stroke="#F4EFE6" stroke-width="1.4" stroke-dasharray="2 9" opacity="0.8"/>
+      <circle r="9" fill="#FFFDF7" stroke="#221A15" stroke-width="2.5"/>
+      <circle r="3" fill="#221A15"/>
+    </g>
+  </defs>
+
+  <!-- paper -->
+  <rect class="paper" width="640" height="420"/>
+
+  <!-- sky & coast -->
+  <circle cx="572" cy="58" r="36" class="clay" opacity="0.9"/>
+  <circle cx="572" cy="58" r="36" fill="url(#pn-dots)"/>
+  <circle cx="572" cy="58" r="36" class="none ink" stroke-width="2"/>
+  <path d="M0 268 H640" class="ink none" stroke-width="2"/>
+  <path d="M0 268 H640 V362 H0 Z" class="blue" opacity="0.28"/>
+  <path d="M30 286 q14 -8 28 0 t28 0  M120 300 q14 -8 28 0 t28 0 M470 290 q14 -8 28 0 t28 0 M540 318 q14 -8 28 0 t28 0 M70 330 q14 -8 28 0 t28 0" class="ink none" stroke-width="1.8" opacity="0.7"/>
+  <!-- breeze lines -->
+  <path d="M40 120 C90 108 130 128 180 116 M60 150 C110 140 150 158 200 148 M560 200 C590 194 610 204 632 198" class="ink none" stroke-width="2" opacity="0.55"/>
+  <path d="M180 116 c10 -3 12 -14 2 -16" class="ink none" stroke-width="2" opacity="0.55"/>
+  <!-- distant gulls -->
+  <path d="M228 70 q8 -8 16 0 q8 -8 16 0 M276 96 q6 -6 12 0 q6 -6 12 0" class="ink none" stroke-width="2"/>
+
+  <!-- ground / boardwalk -->
+  <path d="M0 362 H640 V420 H0 Z" fill="#E7DCCB"/>
+  <path d="M0 362 H640" class="ink none" stroke-width="3"/>
+  <path d="M40 380 H110 M150 392 H260 M300 380 H380 M420 396 H520 M560 382 H620" class="ink none" stroke-width="1.6" opacity="0.5"/>
+  <ellipse cx="330" cy="365" rx="190" ry="7" fill="#221A15" opacity="0.15"/>
+
+  <!-- FAR LEG (behind frame) -->
+  <g opacity="0.9">
+    <path d="M306 198 L336 238 L301 290" class="ink none" stroke-width="9"/>
+    <path d="M306 198 L336 238 L301 290" fill="none" stroke="#B9582D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M288 294 L312 286 L310 298 Z" fill="#B9582D" class="ink" stroke-width="2.2"/>
+  </g>
+
+  <!-- FAR WING reaching bar (behind body) -->
+  <path d="M338 146 C366 152 392 166 410 182 L404 192 C388 184 364 178 340 174 Z" class="blue ink" stroke-width="2.4" opacity="0.85"/>
+
+  <!-- WHEELS -->
+  <use href="#pn-wheel" x="210" y="300"/>
+  <use href="#pn-wheel" x="450" y="300"/>
+
+  <!-- DRIVETRAIN -->
+  <path d="M210 291 L318 294 M210 309 L318 330" fill="none" stroke="#221A15" stroke-width="3.2" stroke-dasharray="3 2"/>
+  <circle cx="210" cy="300" r="11" fill="none" stroke="#221A15" stroke-width="2.5" stroke-dasharray="2.4 1.6"/>
+  <circle cx="318" cy="312" r="19" class="hi ink" stroke-width="2.5"/>
+  <circle cx="318" cy="312" r="21" fill="none" stroke="#221A15" stroke-width="3" stroke-dasharray="2.5 2.5"/>
+  <circle cx="318" cy="312" r="12" class="none ink" stroke-width="1.5"/>
+  <!-- far crank -->
+  <path d="M318 312 L299 292" class="ink none" stroke-width="5"/>
+
+  <!-- FRAME -->
+  <g class="ink" fill="none" stroke-width="7">
+    <path d="M210 300 L318 312"/>            <!-- chainstay -->
+    <path d="M210 300 L298 218"/>            <!-- seat stay -->
+    <path d="M318 312 L294 204"/>            <!-- seat tube -->
+    <path d="M298 220 L426 214"/>            <!-- top tube -->
+    <path d="M318 312 L434 246"/>            <!-- down tube -->
+    <path d="M434 246 Q446 270 450 300"/>    <!-- fork -->
+    <path d="M423 206 L435 248" stroke-width="10"/> <!-- head tube -->
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6">
+    <path d="M210 300 L318 312" stroke="#D96B38"/>
+    <path d="M210 300 L298 218" stroke="#D96B38"/>
+    <path d="M318 312 L294 204" stroke="#D96B38"/>
+    <path d="M298 220 L426 214" stroke="#D96B38"/>
+    <path d="M318 312 L434 246" stroke="#D96B38"/>
+    <path d="M434 246 Q446 270 450 300" stroke="#D96B38"/>
+    <path d="M423 206 L435 248" stroke="#4A748E" stroke-width="5"/>
+  </g>
+  <path d="M332 300 L420 252" stroke="#FFFDF7" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+  <!-- fenders -->
+  <path d="M150 288 A62 62 0 0 1 248 248" class="ink none" stroke-width="2.4" transform="translate(0,-6)"/>
+  <path d="M410 244 A68 68 0 0 1 512 282" class="ink none" stroke-width="2.4"/>
+  <!-- headlamp -->
+  <path d="M438 226 h12 a6 6 0 0 1 0 12 h-12 z" class="hi ink" stroke-width="2"/>
+  <path d="M462 228 L480 222 M463 234 L482 234" class="ink none" stroke-width="1.6" opacity="0.6"/>
+  <!-- stem & bars -->
+  <path d="M423 206 L428 190 L410 184 Q398 182 400 192" class="ink none" stroke-width="5"/>
+  <path d="M406 184 Q397 184 399 194" fill="none" stroke="#4A748E" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- bell -->
+  <circle cx="420" cy="186" r="3.6" class="hi ink" stroke-width="1.6"/>
+  <!-- saddle -->
+  <path d="M294 204 L292 198" class="ink none" stroke-width="5"/>
+  <path d="M268 196 C276 190 304 188 316 194 C310 200 284 202 268 196 Z" class="blue ink" stroke-width="2.4"/>
+
+  <!-- PELICAN -->
+  <g id="pn-pelican">
+    <!-- tail -->
+    <path d="M270 176 L230 166 L242 178 L228 186 L244 190 L234 200 L272 196 Z" class="hi ink" stroke-width="2.4"/>
+    <path d="M240 178 L262 182 M242 190 L264 190" class="ink none" stroke-width="1.4"/>
+    <!-- body -->
+    <path d="M262 190 C250 150 282 120 330 118 C370 116 394 138 390 166 C386 196 350 210 310 206 C286 204 268 200 262 190 Z" class="hi ink" stroke-width="2.8"/>
+    <path d="M300 200 C330 204 362 196 380 178" class="ink none" stroke-width="1.4" opacity="0.5"/>
+    <path d="M330 202 C356 200 376 188 386 170 L390 166 C386 196 350 210 310 206 Z" fill="url(#pn-hatch)"/>
+    <!-- neck -->
+    <path d="M338 132 C332 104 350 80 374 70 C394 62 410 72 406 90 C402 102 390 104 380 110 C368 118 368 130 374 140 C362 146 346 142 338 132 Z" class="hi ink" stroke-width="2.8"/>
+    <path d="M352 120 C350 104 360 92 372 86" class="ink none" stroke-width="1.3" opacity="0.5"/>
+    <!-- crest tuft -->
+    <path d="M376 68 C368 56 360 56 352 60 C362 62 366 66 370 72 C362 68 354 70 348 74 C360 74 368 76 374 80" class="hi ink" stroke-width="2"/>
+    <!-- eye patch & eye -->
+    <path d="M384 72 C392 68 402 72 404 80 C398 84 388 82 384 72 Z" fill="#E9C9A6" class="ink" stroke-width="1.2"/>
+    <circle cx="394" cy="77" r="4.2" class="hi ink" stroke-width="1.8"/>
+    <circle cx="395" cy="77" r="2" fill="#221A15"/>
+    <path d="M386 70 C391 67 398 68 402 71" class="ink none" stroke-width="1.6"/>
+    <!-- pouch (lower mandible) lifted slightly -->
+    <path d="M400 92 C436 96 478 98 516 96 C506 112 478 128 446 130 C420 132 404 120 400 104 Z" class="clay ink" stroke-width="2.6"/>
+    <path d="M400 92 C436 96 478 98 516 96 C506 112 478 128 446 130 C420 132 404 120 400 104 Z" fill="url(#pn-dots)" opacity="0.6"/>
+    <path d="M414 112 C436 120 466 118 492 108" class="ink none" stroke-width="1.4" opacity="0.6"/>
+    <path d="M430 122 C440 116 456 116 470 114" stroke="#FFFDF7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <!-- upper mandible -->
+    <path d="M398 72 C440 72 488 80 526 90 C532 92 532 100 524 100 C520 98 518 96 514 96 C478 94 440 92 400 92 Z" fill="#E8A35C" class="ink" stroke-width="2.6"/>
+    <path d="M404 82 C444 82 486 88 520 94" class="ink none" stroke-width="1.2"/>
+    <path d="M524 100 C528 104 524 108 520 104" class="ink none" stroke-width="2"/>
+    <!-- folded near wing with layered coverts -->
+    <path d="M282 146 C312 128 356 130 372 150 C384 168 366 188 336 192 C308 194 286 186 270 176 C270 164 274 154 282 146 Z" class="blue ink" stroke-width="2.6"/>
+    <path d="M292 152 C316 142 344 142 360 154 M286 164 C312 156 344 158 364 170 M280 176 C304 172 330 176 350 186" class="ink none" stroke-width="1.5"/>
+    <path d="M300 150 C318 146 334 146 348 150" stroke="#FFFDF7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <!-- primaries trailing back -->
+    <path d="M276 178 L246 196 L268 194 L252 206 L282 194 Z" class="blue ink" stroke-width="2.2"/>
+    <!-- arm-wing reaching to the grip -->
+    <path d="M352 152 C374 158 394 170 408 184 L402 194 C386 186 368 182 348 178 Z" class="blue ink" stroke-width="2.4"/>
+    <path d="M362 166 C376 170 388 176 398 184" class="ink none" stroke-width="1.3"/>
+    <!-- feather "fingers" wrapped around grip -->
+    <path d="M396 184 C402 178 410 180 410 188 C410 194 402 198 396 194" class="hi ink" stroke-width="2.2"/>
+    <path d="M400 186 L407 186 M399 191 L406 192" class="ink none" stroke-width="1.4"/>
+  </g>
+
+  <!-- NEAR LEG -->
+  <path d="M312 196 C328 200 346 222 352 250" class="hi ink" stroke-width="2.4"/>
+  <path d="M318 198 L352 252 L340 330" class="ink none" stroke-width="9"/>
+  <path d="M318 198 L352 252 L340 330" fill="none" stroke="#D96B38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="352" cy="252" r="3.4" fill="#221A15"/>
+  <!-- near crank & pedals -->
+  <path d="M318 312 L338 332" class="ink none" stroke-width="6"/>
+  <circle cx="318" cy="312" r="5" class="hi ink" stroke-width="2"/>
+  <rect x="326" y="329" width="26" height="7" rx="2" class="blue ink" stroke-width="2"/>
+  <rect x="287" y="289" width="24" height="6" rx="2" class="blue ink" stroke-width="2" opacity="0.85"/>
+  <!-- webbed near foot -->
+  <path d="M328 330 C334 322 350 320 360 326 L356 332 L348 330 L344 334 L336 331 Z" class="clay ink" stroke-width="2.2"/>
+  <path d="M340 324 L344 333 M350 323 L350 331" class="ink none" stroke-width="1.2"/>
+
+  <!-- motion puffs -->
+  <path d="M120 352 c-8 -10 4 -18 12 -12 c4 -10 18 -6 16 4 c8 0 8 10 0 10 Z" class="hi ink" stroke-width="1.8"/>
+  <path d="M86 300 H128 M70 318 H120" class="ink none" stroke-width="2" opacity="0.6"/>
+
+  <!-- stamp -->
+  <g transform="translate(26 30)">
+    <rect width="132" height="34" rx="3" class="none" stroke="#4A748E" stroke-width="2.4"/>
+    <text x="66" y="22" text-anchor="middle" class="stamp" font-size="13" fill="#4A748E">CLASS P · 01</text>
+  </g>
+
+  <!-- print grain -->
+  <rect width="640" height="420" filter="url(#pn-grain)" style="pointer-events:none"/>
+</svg>

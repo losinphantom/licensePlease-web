@@ -1,0 +1,34 @@
+{
+  "bgm": {
+    "office": "bgm/bgm_office.ogg",
+    "cult": "bgm/bgm_cult.ogg",
+    "sandbox": "bgm/bgm_sandbox.ogg",
+    "rebel": "bgm/bgm_rebel.ogg",
+    "polygraph": "bgm/bgm_polygraph.ogg",
+    "coronation": "bgm/bgm_coronation.ogg",
+    "ending": "bgm/bgm_ending.ogg",
+    "office_warp": "bgm/bgm_office_warp.ogg",
+    "teaparty": "bgm/bgm_teaparty.ogg",
+    "tribunal": "bgm/bgm_tribunal.ogg",
+    "wario_trap": "bgm/bgm_wario_trap.ogg",
+    "heist_pulse": "bgm/bgm_heist_pulse.ogg",
+    "mowan_jingle": "bgm/bgm_mowan_jingle.ogg"
+  },
+  "ambience": "amb/amb_server_hum.ogg",
+  "sfx": {
+    "stamp_normal": "sfx/stamp_normal.ogg",
+    "stamp_override": "sfx/stamp_override.ogg",
+    "paper_01": "sfx/paper_01.ogg",
+    "paper_02": "sfx/paper_02.ogg",
+    "printer_ticket": "sfx/printer_ticket.ogg",
+    "shutter_01": "sfx/shutter_01.ogg",
+    "marker_stroke": "sfx/marker_stroke.ogg",
+    "key_tactile": "sfx/key_tactile.ogg",
+    "ui_notify": "sfx/ui_notify.ogg",
+    "ui_deny_hard": "sfx/ui_deny_hard.ogg",
+    "bell_nasdaq": "sfx/bell_nasdaq.ogg",
+    "trash_crumple": "sfx/trash_crumple.ogg",
+    "tick_clock": "sfx/tick_clock.ogg",
+    "heartbeat_pulse": "sfx/heartbeat_pulse.ogg"
+  }
+}

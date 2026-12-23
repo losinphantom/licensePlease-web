@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 满底无透明角，全部可见主体严守 r=204.8 安全圈内（[106, 406]） -->
+  <rect width="512" height="512" fill="#221A15" />
+  <rect x="118" y="120" width="286" height="286" rx="34" fill="#DC6E3E" />
+  <rect x="106" y="108" width="286" height="286" rx="34" fill="#F3E2C6" stroke="#221A15" stroke-width="14" />
+  <rect x="134" y="346" width="230" height="8" fill="#221A15" />
+  <path d="M148 320 L198 176 L234 176 L284 320 L250 320 L238 284 L192 284 L180 320 Z M200 256 L230 256 L215 208 Z" fill="#221A15" />
+  <path d="M332 168 L360 168 L312 328 L284 328 Z" fill="#DC6E3E" stroke="#221A15" stroke-width="8" stroke-linejoin="miter" />
+</svg>
